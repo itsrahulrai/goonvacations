@@ -61,59 +61,59 @@
            </div>
            <div class="offcanvas-body gap-xl-4">
              <ul class="navbar-nav ms-auto">
-               <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-               <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+               <li class="nav-item"><a class="nav-link active" href="index.php">Home</a></li>
+               <li class="nav-item"><a class="nav-link" href="about.php">About</a></li>
 
                <li class="nav-item dropdown">
                  <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">International</a>
                  <ul class="dropdown-menu fade-down">
-                   <li><a class="dropdown-item" href="tour.html">Thailand</a></li>
-                   <li><a class="dropdown-item" href="tour-2.html">Bali</a></li>
-                   <li><a class="dropdown-item" href="tour-3.html">Singapore</a></li>
-                   <li><a class="dropdown-item" href="tour-category.html">Europe</a></li>
-                   <li><a class="dropdown-item" href="tour-single.html">Vietnam</a></li>
-                   <li><a class="dropdown-item" href="tour-booking.html">Dubai</a></li>
-                   <li><a class="dropdown-item" href="tour-booking.html">Maldives</a></li>
+                   <li><a class="dropdown-item" href="thailand.php">Thailand</a></li>
+                   <li><a class="dropdown-item" href="bali.php">Bali</a></li>
+                   <li><a class="dropdown-item" href="singapore.php">Singapore</a></li>
+                   <li><a class="dropdown-item" href="europe.php">Europe</a></li>
+                   <li><a class="dropdown-item" href="vietnam.php">Vietnam</a></li>
+                   <li><a class="dropdown-item" href="dubai.php">Dubai</a></li>
+                   <li><a class="dropdown-item" href="maldives.php">Maldives</a></li>
                  </ul>
                </li>
 
                <li class="nav-item dropdown">
                  <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Domestic</a>
                  <ul class="dropdown-menu fade-down">
-                   <li><a class="dropdown-item" href="tour.html">North-East</a></li>
-                   <li><a class="dropdown-item" href="tour-2.html">South</a></li>
-                   <li><a class="dropdown-item" href="tour-category.html">Rajasthan</a></li>
-                   <li><a class="dropdown-item" href="tour-single.html">Kashmir</a></li>
-                   <li><a class="dropdown-item" href="tour-booking.html">Goa</a></li>
+                   <li><a class="dropdown-item" href="north-east.php">North-East</a></li>
+                   <li><a class="dropdown-item" href="south.php">South</a></li>
+                   <li><a class="dropdown-item" href="rajasthan.php">Rajasthan</a></li>
+                   <li><a class="dropdown-item" href="kashmir.php">Kashmir</a></li>
+                   <li><a class="dropdown-item" href="goa.php">Goa</a></li>
                  </ul>
                </li>
 
                <li class="nav-item dropdown">
                  <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Cruises</a>
                  <ul class="dropdown-menu fade-down">
-                   <li><a class="dropdown-item" href="blog.html">Royal Caribbean Cruise</a></li>
-                   <li><a class="dropdown-item" href="blog.html">Celebrity Cruise</a></li>
-                   <li><a class="dropdown-item" href="blog.html">Genting Dream Cruise</a></li>
-                   <li><a class="dropdown-item" href="blog.html">Cordelia Cruise</a></li>
-                   <li><a class="dropdown-item" href="blog.html">Disney Cruise</a></li>
+                   <li><a class="dropdown-item" href="royal-caribbean-cruise.php">Royal Caribbean Cruise</a></li>
+                   <li><a class="dropdown-item" href="celebrity-cruise.php">Celebrity Cruise</a></li>
+                   <li><a class="dropdown-item" href="genting-dream-cruise.php">Genting Dream Cruise</a></li>
+                   <li><a class="dropdown-item" href="cordelia-cruise.php">Cordelia Cruise</a></li>
+                   <li><a class="dropdown-item" href="disney-cruise.php">Disney Cruise</a></li>
                  </ul>
                </li>
 
                <li class="nav-item dropdown">
                  <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
                  <ul class="dropdown-menu fade-down">
-                   <li><a class="dropdown-item" href="contact.html">Ticketing</a></li>
-                   <li><a class="dropdown-item" href="contact.html">Visa</a></li>
-                   <li><a class="dropdown-item" href="contact.html">Packages</a></li>
+                   <li><a class="dropdown-item" href="ticketing.php">Ticketing</a></li>
+                   <li><a class="dropdown-item" href="visa.php">Visa</a></li>
+                   <li><a class="dropdown-item" href="packages.php">Packages</a></li>
                  </ul>
                </li>
-               <li class="nav-item"><a class="nav-link" href="#">Hotels</a></li>
-               <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+               <li class="nav-item"><a class="nav-link" href="hotels.php">Hotels</a></li>
+               <li class="nav-item"><a class="nav-link" href="contact-us.php">Contact</a></li>
              </ul>
              <!-- nav-right -->
              <div class="nav-right">
                <div class="nav-btn">
-                 <a href="contact.html" class="theme-btn">Let's Talk<i class="fas fa-arrow-right"></i></a>
+                 <a href="contact-us.php" class="theme-btn">Let's Talk<i class="fas fa-arrow-right"></i></a>
                </div>
              </div>
            </div>
