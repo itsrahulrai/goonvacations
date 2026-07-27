@@ -22,14 +22,14 @@ ob_start();
     <div class="container">
         <!-- Added g-4 g-lg-5 for proper spacing -->
         <div class="row g-4 g-lg-5">
-            
+
             <!-- Main Content Column: Appears FIRST on mobile (order-1), FIRST on large screens (order-lg-1) -->
             <div class="col-lg-8 order-1 order-lg-1">
                 <div class="tour-single-wrap">
                     <div class="tour-single-slider owl-carousel owl-theme">
-                        <img src="assets/img/tour/single-1.jpg" alt="" />
-                        <img src="assets/img/tour/single-2.jpg" alt="" />
-                        <img src="assets/img/tour/single-3.jpg" alt="" />
+                        <img src="assets/img/tour/single-1.png" alt="" />
+                        <img src="assets/img/tour/single-2.png" alt="" />
+                        <img src="assets/img/tour/single-3.png" alt="" />
                     </div>
                     <div class="tour-single-top">
                         <div class="top-info">
