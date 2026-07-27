@@ -12,18 +12,27 @@
                        <div class="col-lg-5">
                            <div class="footer-widget-box about-us">
                                <a href="#" class="footer-logo">
-                                   <img src="assets/img/logo/logo.png" alt="" />
+                                   <img src="assets/img/logo/logo2.png" alt="" />
                                </a>
                                <p>
-                                   We are many variations of passages available but the majority have suffered alteration some form by injected humour
-                                   words page when looking at its layout believable.
+                                   Welcome to Go On Vacations, your trusted travel partner for unforgettable journeys, handcrafted itineraries, personalized tours, premium accommodations, and seamless travel experiences designed around your dreams.
                                </p>
                                <div class="footer-download mt-4">
-                                   <h4>Download App</h4>
-                                   <div class="download-btn">
-                                       <a href="#" class="play-store"><img src="assets/img/download/play-store.svg" alt="" /></a>
-                                       <a href="#" class="app-store"><img src="assets/img/download/app-store.html" alt="" /></a>
-                                   </div>
+                                   <h4>Follow Us</h4>
+                                   <ul class="footer-social">
+                                       <li>
+                                           <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                       </li>
+                                       <li>
+                                           <a href="#"><i class="fab fa-x-twitter"></i></a>
+                                       </li>
+                                       <li>
+                                           <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                       </li>
+                                       <li>
+                                           <a href="#"><i class="fab fa-youtube"></i></a>
+                                       </li>
+                                   </ul>
                                </div>
                            </div>
                        </div>
@@ -32,50 +41,54 @@
                                <h4 class="footer-widget-title">Company</h4>
                                <ul class="footer-list">
                                    <li>
+                                       <a href="faq.html"><i class="far fa-angle-double-right"></i>Home</a>
+                                   </li>
+                                   <li>
                                        <a href="about.html"><i class="far fa-angle-double-right"></i>About Us</a>
                                    </li>
                                    <li>
-                                       <a href="faq.html"><i class="far fa-angle-double-right"></i>FAQ's</a>
+                                       <a href="blog.html"><i class="far fa-angle-double-right"></i>Ticketing</a>
                                    </li>
                                    <li>
-                                       <a href="blog.html"><i class="far fa-angle-double-right"></i>Update News</a>
+                                       <a href="terms.html"><i class="far fa-angle-double-right"></i>Visa</a>
+                                   </li>
+                                   <li>
+                                       <a href="privacy.html"><i class="far fa-angle-double-right"></i>Packages</a>
                                    </li>
                                    <li>
                                        <a href="contact.html"><i class="far fa-angle-double-right"></i>Contact Us</a>
-                                   </li>
-                                   <li>
-                                       <a href="terms.html"><i class="far fa-angle-double-right"></i>Terms Of Service</a>
-                                   </li>
-                                   <li>
-                                       <a href="privacy.html"><i class="far fa-angle-double-right"></i>Privacy policy</a>
                                    </li>
                                </ul>
                            </div>
                        </div>
                        <div class="col-6 col-lg-2">
                            <div class="footer-widget-box list">
-                               <h4 class="footer-widget-title">Popular Tour</h4>
+                               <h4 class="footer-widget-title">Destinations</h4>
                                <ul class="footer-list">
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Solo Tour</a>
+                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Thailand</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Family Tour</a>
+                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Bali</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Adventure Tour</a>
+                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Singapore</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Beach Gateways</a>
+                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Europe</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Honeymoon Tour</a>
+                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Vietnam</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Group Tour</a>
+                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Dubai</a>
+                                   </li>
+                                   <li>
+                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Maldives</a>
                                    </li>
                                </ul>
                            </div>
+
                        </div>
                        <div class="col-lg-3">
                            <div class="footer-widget-box">
@@ -83,37 +96,41 @@
                                <div class="footer-contact">
                                    <div class="footer-contact-item">
                                        <div class="icon">
-                                           <img src="assets/img/icon/call.svg" alt="" />
+                                           <img src="assets/img/icon/address.svg" alt="" />
                                        </div>
                                        <div class="content">
-                                           <h5>Call Us</h5>
-                                           <a href="tel:+21236547898">+2 123 654 7898</a>
+                                           <h5>Office Address</h5>
+                                           <div class="d-flex flex-column gap-2">
+                                               <p class="mb-0">
+                                                   H-120, LG 05 A, DR Business Park,<br>
+                                                   Sector 63, Noida - 201301
+                                               </p>
+                                           </div>
                                        </div>
                                    </div>
                                    <div class="footer-contact-item">
                                        <div class="icon">
-                                           <img src="assets/img/icon/email.html" alt="" />
+                                           <img src="assets/img/icon/call.svg" alt="" />
+                                       </div>
+                                       <div class="content">
+                                           <h5>Call Us</h5>
+                                           <div class="d-flex flex-column gap-2">
+                                               <a href="tel:+919354821965">+91-9354821965</a>
+                                               <a href="tel:+919354821965">+91-9354821965</a>
+                                           </div>
+                                       </div>
+                                   </div>
+                                   <div class="footer-contact-item">
+                                       <div class="icon">
+                                           <img src="assets/img/icon/email.svg" alt="" />
                                        </div>
                                        <div class="content">
                                            <h5>Mail Us</h5>
-                                           <a href="mailto:info@example.com">info@example.com</a>
+                                           <a href="mailto:info@example.com">sales@goonvacations.in</a>
                                        </div>
                                    </div>
                                </div>
-                               <ul class="footer-social">
-                                   <li>
-                                       <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                   </li>
-                                   <li>
-                                       <a href="#"><i class="fab fa-x-twitter"></i></a>
-                                   </li>
-                                   <li>
-                                       <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                                   </li>
-                                   <li>
-                                       <a href="#"><i class="fab fa-youtube"></i></a>
-                                   </li>
-                               </ul>
+
                            </div>
                        </div>
                    </div>
@@ -122,7 +139,7 @@
        </div>
        <div class="container">
            <div class="copyright text-center">
-               <p class="copyright-text">&copy; Copyright <span id="date"></span> <a href="#"> Touria </a> All Rights Reserved.</p>
+               <p class="copyright-text">&copy; Copyright <span id="date"></span> <a href="#"> GO ON Vacations </a> All Rights Reserved.</p>
            </div>
        </div>
    </footer>

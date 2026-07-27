@@ -53,9 +53,7 @@ ob_start();
 <!-- hero area end -->
 
 
-
-
-<!-- activity-area -->
+<!-- Destinations-area -->
 <div class="activity-area py-120">
   <div class="container">
     <div class="row">
@@ -179,7 +177,7 @@ ob_start();
     </div>
   </div>
 </div>
-<!-- activity-area end -->
+<!-- Destinations-area end -->
 
 <!-- banner area -->
 <div class="banner-area2  py-120" style="background-color: #FFF8EE;">
@@ -195,12 +193,12 @@ ob_start();
         </div>
       </div>
 
-      <!-- Right Side: Offer Cards Grid -->
+      <!-- Right Side: Offer Cards Slider -->
       <div class="col-lg-8">
-        <div class="row g-4">
+        <div class="banner-slider owl-carousel owl-theme row g-4 wow fadeInUp" data-wow-delay=".2s">
           <!-- Card 1 -->
-          <div class="col-md-4">
-            <div class="banner-item wow fadeInUp" data-wow-delay=".2s">
+          <div class="item col-12">
+            <div class="banner-item">
               <div class="banner-img">
                 <img src="assets/img/offers/b1.png" alt="Special Travel Offer" />
               </div>
@@ -208,8 +206,8 @@ ob_start();
           </div>
 
           <!-- Card 2 -->
-          <div class="col-md-4">
-            <div class="banner-item wow fadeInUp" data-wow-delay=".4s">
+          <div class="item col-12">
+            <div class="banner-item">
               <div class="banner-img">
                 <img src="assets/img/offers/b2.png" alt="Special Travel Offer" />
               </div>
@@ -217,8 +215,8 @@ ob_start();
           </div>
 
           <!-- Card 3 -->
-          <div class="col-md-4">
-            <div class="banner-item wow fadeInUp" data-wow-delay=".6s">
+          <div class="item col-12">
+            <div class="banner-item">
               <div class="banner-img">
                 <img src="assets/img/offers/b3.png" alt="Special Travel Offer" />
               </div>
@@ -384,279 +382,376 @@ ob_start();
 
 
 
-<!-- tour-area -->
-<div class="tour-area bg-2 pt-90 pb-100">
-  <div class="shape-1">
-    <img src="assets/img/shape/02.png" alt="" />
-  </div>
-  <div class="container-fluid px-lg-5">
+<!-- International tour-area -->
+<div class="tour-area bg pt-90 pb-100" style="background-color: #FFF8EE;">
+  <div class="container">
     <div class="row">
       <div class="col-12">
         <div class="site-heading inline wow fadeInDown" data-wow-delay=".2s">
           <div>
-            <span class="site-title-tagline"><i class="far fa-backpack"></i>Our Tours</span>
-            <h3 class="site-title">Let's check our popular tours</h3>
+            <span class="site-title-tagline">
+              <i class="far fa-globe"></i>International Tours
+            </span>
+            <h3 class="site-title">Explore the World's Top Destinations</h3>
           </div>
           <div>
-            <a href="tour.html" class="theme-btn">View All Tours<i class="fas fa-arrow-right"></i></a>
+            <a href="tour.html" class="theme-btn">
+              View All Tours <i class="fas fa-arrow-right"></i>
+            </a>
           </div>
         </div>
       </div>
     </div>
-    <div class="tour-slider popup-gallery owl-carousel owl-theme wow fadeInUp" data-wow-delay=".2s">
+    <div class="tour-slider owl-carousel owl-theme wow fadeInUp" data-wow-delay=".2s">
+
+      <!-- Thailand -->
       <div class="item">
         <div class="tour-item">
-          <span class="tour-badge">Featured</span>
+          <span class="tour-badge" style="background: #28a745;">Featured</span>
           <div class="tour-img">
             <a href="#" class="favorite"><i class="far fa-heart"></i></a>
-            <div class="ani-img">
-              <img src="assets/img/tour/01.jpg" alt="" />
-            </div>
+            <img src="assets/img/tour/thailand.png" alt="Thailand" />
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <div class="tour-top">
-              <a href="#" class="tour-category"><i class="far fa-tag"></i> Family</a>
-              <span class="tour-place"><i class="far fa-earth-americas"></i> 10 Places</span>
-            </div>
-            <h4 class="tour-title"><a href="tour-single.html">France Adventure Tour</a></h4>
-            <p class="tour-location"><i class="far fa-location-dot"></i> 13 Rue Massenet Road, Nice</p>
+            <h4 class="tour-title"><a href="tour-single.html">Thailand</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Bangkok & Phuket</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
               <span class="tour-rate-type">Excellent</span>
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
-            <div class="tour-duration"><i class="far fa-clock"></i> 5 Days 4 Nights Trip</div>
             <div class="tour-bottom">
-              <div class="tour-price">From <span>$429</span></div>
               <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Bali -->
       <div class="item">
         <div class="tour-item">
+          <span class="tour-badge" style="background: #ff5722;">Best Seller</span>
           <div class="tour-img">
             <a href="#" class="favorite"><i class="far fa-heart"></i></a>
-            <div class="ani-img">
-              <img src="assets/img/tour/02.jpg" alt="" />
-            </div>
+            <img src="assets/img/tour/bali.png" alt="Bali" />
             <img class="shape" src="assets/img/shape/01.png" alt="" />
-            <div class="tour-btn">
-              <a class="popup-img" href="assets/img/tour/02.jpg"><i class="far fa-image"></i></a>
-              <a class="popup-youtube" href="https://www.youtube.com/watch?v=jLS3DrTJrpI"><i class="far fa-video"></i></a>
-            </div>
           </div>
           <div class="tour-content">
-            <div class="tour-top">
-              <a href="#" class="tour-category"><i class="far fa-tag"></i> Adventure</a>
-              <span class="tour-place"><i class="far fa-earth-americas"></i> 10 Places</span>
-            </div>
-            <h4 class="tour-title"><a href="tour-single.html">France Adventure Tour</a></h4>
-            <p class="tour-location"><i class="far fa-location-dot"></i> 13 Rue Massenet Road, Nice</p>
+            <h4 class="tour-title"><a href="tour-single.html">Bali</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Ubud & Seminyak</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
               <span class="tour-rate-type">Excellent</span>
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
-            <div class="tour-duration"><i class="far fa-clock"></i> 5 Days 4 Nights Trip</div>
             <div class="tour-bottom">
-              <div class="tour-price">From <span>$385</span></div>
               <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Singapore -->
       <div class="item">
         <div class="tour-item">
-          <span class="tour-badge badge-discount">25% Save</span>
+          <span class="tour-badge" style="background: #17a2b8;">Must Visit</span>
           <div class="tour-img">
             <a href="#" class="favorite"><i class="far fa-heart"></i></a>
-            <div class="ani-img">
-              <img src="assets/img/tour/03.jpg" alt="" />
-            </div>
+            <img src="assets/img/tour/singapore.png" alt="Singapore" />
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <div class="tour-top">
-              <a href="#" class="tour-category"><i class="far fa-tag"></i> Solo</a>
-              <span class="tour-place"><i class="far fa-earth-americas"></i> 10 Places</span>
-            </div>
-            <h4 class="tour-title"><a href="tour-single.html">France Adventure Tour</a></h4>
-            <p class="tour-location"><i class="far fa-location-dot"></i> 13 Rue Massenet Road, Nice</p>
+            <h4 class="tour-title"><a href="tour-single.html">Singapore</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Marina Bay, Singapore</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
               <span class="tour-rate-type">Excellent</span>
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
-            <div class="tour-duration"><i class="far fa-clock"></i> 5 Days 4 Nights Trip</div>
             <div class="tour-bottom">
-              <div class="tour-price">From <span>$520</span></div>
               <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Europe -->
       <div class="item">
         <div class="tour-item">
+          <span class="tour-badge" style="background: #6f42c1;">Iconic</span>
           <div class="tour-img">
             <a href="#" class="favorite"><i class="far fa-heart"></i></a>
-            <div class="ani-img">
-              <img src="assets/img/tour/04.jpg" alt="" />
-            </div>
+            <img src="assets/img/tour/europe.png" alt="Europe" />
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <div class="tour-top">
-              <a href="#" class="tour-category"><i class="far fa-tag"></i> Honeymoon</a>
-              <span class="tour-place"><i class="far fa-earth-americas"></i> 10 Places</span>
-            </div>
-            <h4 class="tour-title"><a href="tour-single.html">France Adventure Tour</a></h4>
-            <p class="tour-location"><i class="far fa-location-dot"></i> 13 Rue Massenet Road, Nice</p>
+            <h4 class="tour-title"><a href="tour-single.html">Europe</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Paris & Zurich</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
               <span class="tour-rate-type">Excellent</span>
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
-            <div class="tour-duration"><i class="far fa-clock"></i> 5 Days 4 Nights Trip</div>
             <div class="tour-bottom">
-              <div class="tour-price">From <span>$640</span></div>
               <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Vietnam -->
       <div class="item">
         <div class="tour-item">
+          <span class="tour-badge" style="background: #20c997;">Eco Tour</span>
           <div class="tour-img">
             <a href="#" class="favorite"><i class="far fa-heart"></i></a>
-            <div class="ani-img">
-              <img src="assets/img/tour/05.jpg" alt="" />
-            </div>
+            <img src="assets/img/tour/vietnam.png" alt="Vietnam" />
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <div class="tour-top">
-              <a href="#" class="tour-category"><i class="far fa-tag"></i> Beach</a>
-              <span class="tour-place"><i class="far fa-earth-americas"></i> 10 Places</span>
-            </div>
-            <h4 class="tour-title"><a href="tour-single.html">France Adventure Tour</a></h4>
-            <p class="tour-location"><i class="far fa-location-dot"></i> 13 Rue Massenet Road, Nice</p>
+            <h4 class="tour-title"><a href="tour-single.html">Vietnam</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Hanoi & Ha Long Bay</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
               <span class="tour-rate-type">Excellent</span>
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
-            <div class="tour-duration"><i class="far fa-clock"></i> 5 Days 4 Nights Trip</div>
             <div class="tour-bottom">
-              <div class="tour-price">From <span>$815</span></div>
               <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Dubai -->
       <div class="item">
         <div class="tour-item">
+          <span class="tour-badge" style="background: #fd7e14;">Luxury</span>
           <div class="tour-img">
             <a href="#" class="favorite"><i class="far fa-heart"></i></a>
-            <div class="ani-img">
-              <img src="assets/img/tour/06.jpg" alt="" />
-            </div>
+            <img src="assets/img/tour/dubai.png" alt="Dubai" />
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <div class="tour-top">
-              <a href="#" class="tour-category"><i class="far fa-tag"></i> Holiday</a>
-              <span class="tour-place"><i class="far fa-earth-americas"></i> 10 Places</span>
-            </div>
-            <h4 class="tour-title"><a href="tour-single.html">France Adventure Tour</a></h4>
-            <p class="tour-location"><i class="far fa-location-dot"></i> 13 Rue Massenet Road, Nice</p>
+            <h4 class="tour-title"><a href="tour-single.html">Dubai</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Downtown Dubai, UAE</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
               <span class="tour-rate-type">Excellent</span>
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
-            <div class="tour-duration"><i class="far fa-clock"></i> 5 Days 4 Nights Trip</div>
             <div class="tour-bottom">
-              <div class="tour-price">From <span>$293</span></div>
               <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Maldives -->
       <div class="item">
         <div class="tour-item">
+          <span class="tour-badge" style="background: #e83e8c;">Paradise</span>
           <div class="tour-img">
             <a href="#" class="favorite"><i class="far fa-heart"></i></a>
-            <div class="ani-img">
-              <img src="assets/img/tour/07.jpg" alt="" />
-            </div>
+            <img src="assets/img/tour/maldives.png" alt="Maldives" />
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <div class="tour-top">
-              <a href="#" class="tour-category"><i class="far fa-tag"></i> Group</a>
-              <span class="tour-place"><i class="far fa-earth-americas"></i> 10 Places</span>
-            </div>
-            <h4 class="tour-title"><a href="tour-single.html">France Adventure Tour</a></h4>
-            <p class="tour-location"><i class="far fa-location-dot"></i> 13 Rue Massenet Road, Nice</p>
+            <h4 class="tour-title"><a href="tour-single.html">Maldives</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Male Atoll, Maldives</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
               <span class="tour-rate-type">Excellent</span>
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
-            <div class="tour-duration"><i class="far fa-clock"></i> 5 Days 4 Nights Trip</div>
             <div class="tour-bottom">
-              <div class="tour-price">From <span>$464</span></div>
               <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
       </div>
-      <div class="item">
-        <div class="tour-item">
-          <div class="tour-img">
-            <a href="#" class="favorite"><i class="far fa-heart"></i></a>
-            <div class="ani-img">
-              <img src="assets/img/tour/08.jpg" alt="" />
-            </div>
-            <img class="shape" src="assets/img/shape/01.png" alt="" />
-          </div>
-          <div class="tour-content">
-            <div class="tour-top">
-              <a href="#" class="tour-category"><i class="far fa-tag"></i> Historical</a>
-              <span class="tour-place"><i class="far fa-earth-americas"></i> 10 Places</span>
-            </div>
-            <h4 class="tour-title"><a href="tour-single.html">France Adventure Tour</a></h4>
-            <p class="tour-location"><i class="far fa-location-dot"></i> 13 Rue Massenet Road, Nice</p>
-            <div class="tour-rate">
-              <span class="badge"><i class="far fa-star"></i> 5.0</span>
-              <span class="tour-rate-type">Excellent</span>
-              <span class="tour-rate-review">(2.5k Reviews)</span>
-            </div>
-            <div class="tour-duration"><i class="far fa-clock"></i> 5 Days 4 Nights Trip</div>
-            <div class="tour-bottom">
-              <div class="tour-price">From <span>$378</span></div>
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
-            </div>
-          </div>
-        </div>
-      </div>
+
     </div>
   </div>
 </div>
-<!-- tour-area end -->
+<!-- International tour-area end -->
 
 
-<!-- visa area -->
+<!-- Domestic tour-area -->
+<div class="tour-area bg pt-90 pb-100" style="background-color: #F0F8FF;">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="site-heading inline wow fadeInDown" data-wow-delay=".2s">
+          <div>
+            <span class="site-title-tagline">
+              <i class="far fa-globe"></i>Domestic Tours
+            </span>
+            <h3 class="site-title">Explore India's Top Destinations</h3>
+          </div>
+          <div>
+            <a href="tour.html" class="theme-btn">
+              View All Tours <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tour-slider owl-carousel owl-theme wow fadeInUp" data-wow-delay=".2s">
+
+      <!-- North-East -->
+      <div class="item">
+        <div class="tour-item">
+          <span class="tour-badge" style="background: #28a745;">Featured</span>
+          <div class="tour-img">
+            <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+            <img src="assets/img/tour/north-east.png" alt="North-East" />
+            <img class="shape" src="assets/img/shape/01.png" alt="" />
+          </div>
+          <div class="tour-content">
+            <h4 class="tour-title"><a href="tour-single.html">North-East</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Meghalaya & Sikkim</p>
+            <div class="tour-rate">
+              <span class="badge"><i class="far fa-star"></i> 5.0</span>
+              <span class="tour-rate-type">Excellent</span>
+              <span class="tour-rate-review">(2.5k Reviews)</span>
+            </div>
+            <div class="tour-bottom">
+              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- South -->
+      <div class="item">
+        <div class="tour-item">
+          <span class="tour-badge" style="background: #ff5722;">Best Seller</span>
+          <div class="tour-img">
+            <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+            <img src="assets/img/tour/south.png" alt="South" />
+            <img class="shape" src="assets/img/shape/01.png" alt="" />
+          </div>
+          <div class="tour-content">
+            <h4 class="tour-title"><a href="tour-single.html">South</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Munnar & Kerala Backwaters</p>
+            <div class="tour-rate">
+              <span class="badge"><i class="far fa-star"></i> 5.0</span>
+              <span class="tour-rate-type">Excellent</span>
+              <span class="tour-rate-review">(2.5k Reviews)</span>
+            </div>
+            <div class="tour-bottom">
+              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rajasthan -->
+      <div class="item">
+        <div class="tour-item">
+          <span class="tour-badge" style="background: #6f42c1;">Royal Heritage</span>
+          <div class="tour-img">
+            <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+            <img src="assets/img/tour/rajasthan.png" alt="Rajasthan" />
+            <img class="shape" src="assets/img/shape/01.png" alt="" />
+          </div>
+          <div class="tour-content">
+            <h4 class="tour-title"><a href="tour-single.html">Rajasthan</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Jaipur & Udaipur</p>
+            <div class="tour-rate">
+              <span class="badge"><i class="far fa-star"></i> 5.0</span>
+              <span class="tour-rate-type">Excellent</span>
+              <span class="tour-rate-review">(2.5k Reviews)</span>
+            </div>
+            <div class="tour-bottom">
+              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kashmir -->
+      <div class="item">
+        <div class="tour-item">
+          <span class="tour-badge" style="background: #007bff;">Heaven on Earth</span>
+          <div class="tour-img">
+            <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+            <img src="assets/img/tour/kashmir.png" alt="Kashmir" />
+            <img class="shape" src="assets/img/shape/01.png" alt="" />
+          </div>
+          <div class="tour-content">
+            <h4 class="tour-title"><a href="tour-single.html">Kashmir</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> Srinagar & Gulmarg</p>
+            <div class="tour-rate">
+              <span class="badge"><i class="far fa-star"></i> 5.0</span>
+              <span class="tour-rate-type">Excellent</span>
+              <span class="tour-rate-review">(2.5k Reviews)</span>
+            </div>
+            <div class="tour-bottom">
+              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Goa -->
+      <div class="item">
+        <div class="tour-item">
+          <span class="tour-badge" style="background: #e83e8c;">Party & Relax</span>
+          <div class="tour-img">
+            <a href="#" class="favorite"><i class="far fa-heart"></i></a>
+            <img src="assets/img/tour/goa.png" alt="Goa" />
+            <img class="shape" src="assets/img/shape/01.png" alt="" />
+          </div>
+          <div class="tour-content">
+            <h4 class="tour-title"><a href="tour-single.html">Goa</a></h4>
+            <p class="tour-location"><i class="far fa-location-dot"></i> North & South Goa Beaches</p>
+            <div class="tour-rate">
+              <span class="badge"><i class="far fa-star"></i> 5.0</span>
+              <span class="tour-rate-type">Excellent</span>
+              <span class="tour-rate-review">(2.5k Reviews)</span>
+            </div>
+            <div class="tour-bottom">
+              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- Domestic tour-area end -->
+
+
+<!-- Travel By Activity -->
 <div class="visa-area py-120">
   <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="site-heading inline wow fadeInDown" data-wow-delay=".2s">
+          <div>
+            <span class="site-title-tagline">
+              <i class="far fa-backpack"></i>Travel By Activity
+            </span>
+            <h3 class="site-title">Complete Travel Solutions</h3>
+            <p class="site-description">
+              Flights, hotels, visas, cruises, and holiday packages—all in one place.
+            </p>
+          </div>
+          <div>
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-5">
       <!-- Card 1 -->
       <div class="col">
         <div class="visa-item">
           <div class="visa-img">
-            <img src="assets/img/visa/03.jpg" alt="" />
+            <img src="assets/img/visa/hotel.png" alt="" />
           </div>
           <div class="visa-content">
             <h4><a href="visa-single.html">Hotels Booking</a></h4>
@@ -668,7 +763,7 @@ ob_start();
       <div class="col">
         <div class="visa-item">
           <div class="visa-img">
-            <img src="assets/img/visa/03.jpg" alt="" />
+            <img src="assets/img/visa/ticketing.png" alt="" />
           </div>
           <div class="visa-content">
             <h4><a href="visa-single.html">Ticketing</a></h4>
@@ -680,7 +775,7 @@ ob_start();
       <div class="col">
         <div class="visa-item">
           <div class="visa-img">
-            <img src="assets/img/visa/03.jpg" alt="" />
+            <img src="assets/img/visa/visa-assistance.png" alt="" />
           </div>
           <div class="visa-content">
             <h4><a href="visa-single.html">Visa Assistance</a></h4>
@@ -692,7 +787,7 @@ ob_start();
       <div class="col">
         <div class="visa-item">
           <div class="visa-img">
-            <img src="assets/img/visa/03.jpg" alt="" />
+            <img src="assets/img/visa/cruises.png" alt="" />
           </div>
           <div class="visa-content">
             <h4><a href="visa-single.html">Cruises</a></h4>
@@ -704,7 +799,7 @@ ob_start();
       <div class="col">
         <div class="visa-item">
           <div class="visa-img">
-            <img src="assets/img/visa/03.jpg" alt="" />
+            <img src="assets/img/visa/packages.png" alt="" />
           </div>
           <div class="visa-content">
             <h4><a href="visa-single.html">Packages</a></h4>
@@ -714,7 +809,150 @@ ob_start();
     </div>
   </div>
 </div>
-<!-- visa area end -->
+<!-- Travel By Activity -->
+
+<!-- testimonial-area -->
+<div class="testimonial-area bg pt-120 pb-120">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="site-heading inline wow fadeInDown" data-wow-delay=".2s">
+          <div>
+            <span class="site-title-tagline">
+              <i class="far fa-star"></i>Real Stories, Real Smiles
+            </span>
+            <h3 class="site-title">Loved by Thousands of Happy Travelers</h3>
+            <p class="site-description">
+              Every journey begins with trust. Discover why travelers choose Go On Vacations for unforgettable experiences and exceptional service.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-3">
+        <div class="testimonial-box">
+          <div class="img">
+            <div class="ani-img">
+              <img src="assets/img/testimonial/06.png" alt="" />
+            </div>
+          </div>
+          <div class="content">
+            <div class="travel-elite-badge">
+              <div class="content">
+                <p>Making Every Trip Simple, Safe, and Unforgettable</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-9">
+        <div class="testimonial-slider owl-carousel owl-theme wow fadeInUp" data-wow-delay=".1s">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-item">
+            <div class="content">
+              <div class="icon">
+                <img src="assets/img/icon/quote.svg" alt="" />
+              </div>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <div class="quote">
+                <p>
+                  We faced no hassles during our entire stay, and the trip went smoothly. All the hotels were located at convenient places within the city, and the cabs were right on time and accommodating of any changes.
+                </p>
+              </div>
+              <div class="bottom">
+                <div class="author">
+                  <div class="author-img">
+                    <img src="assets/img/testimonial/01.jpg" alt="" />
+                  </div>
+                  <div class="author-info">
+                    <h4>Alok Sharma</h4>
+                    <p>Customer</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-item">
+            <div class="content">
+              <div class="icon">
+                <img src="assets/img/icon/quote.svg" alt="" />
+              </div>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <div class="quote">
+                <p>
+                  Had a wonderful trip to Turkey. Thank Go On Vacation for guiding us in getting our travel and visa on time. After so much trouble from my side, she handles all my tantrums very politely. We have amazing memories all together. Thank you, team.
+                </p>
+              </div>
+              <div class="bottom">
+                <div class="author">
+                  <div class="author-img">
+                    <img src="assets/img/testimonial/01.jpg" alt="" />
+                  </div>
+                  <div class="author-info">
+                    <h4>Sathiya Keerthana</h4>
+                    <p>Customer</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-item">
+            <div class="content">
+              <div class="icon">
+                <img src="assets/img/icon/quote.svg" alt="" />
+              </div>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <div class="quote">
+                <p>
+                  Go On Vacations was a great one-stop solution for our honeymoon trip - they were very professional and suggested some of the best packages for our Maldives honeymoon in December. Once again thanking the team.
+                </p>
+              </div>
+              <div class="bottom">
+                <div class="author">
+                  <div class="author-img">
+                    <img src="assets/img/testimonial/01.jpg" alt="" />
+                  </div>
+                  <div class="author-info">
+                    <h4>Joydeep Mishra</h4>
+                    <p>Customer</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- testimonial-area end -->
+
 
 
 <?php

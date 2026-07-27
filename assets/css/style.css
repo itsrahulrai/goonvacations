@@ -930,7 +930,6 @@ label {
   color: var(--theme-color);
   background-color: transparent;
 }
-
 /*====================
 9. Breadcrumb css
 ======================*/
@@ -1004,6 +1003,16 @@ label {
   color: var(--theme-color);
 }
 
+/* Mobile View Adjustments (Height aur Size chota karne ke liye) */
+@media (max-width: 768px) {
+  .site-breadcrumb {
+    padding-top: 60px;   /* Height choti karne ke liye */
+    padding-bottom: 60px;/* Height choti karne ke liye */
+  }
+  .site-breadcrumb .breadcrumb-title {
+    font-size: 24px;    /* Mobile ke liye title size chota kiya */
+  }
+}
 /*====================
 10. Pagination css 
 ======================*/
@@ -5057,7 +5066,7 @@ label {
 40. Footer css
 ======================*/
 .footer-area {
-  background: var(--footer-bg);
+  background: #002844;
   position: relative;
   overflow: hidden;
   z-index: 1;
@@ -5745,7 +5754,7 @@ label {
   color: var(--color-white);
   font-size: 14px;
   padding: 0px 10px;
-  border-radius: 50px;
+  border-radius: 9px;
   box-shadow: var(--box-shadow);
   z-index: 2;
 }
@@ -6295,6 +6304,146 @@ label {
 }
 .tour-single .sidebar .help p a:hover {
   color: var(--theme-color2);
+}
+
+
+/* --- Sticky Sidebar & Action Buttons --- */
+.tour-single .col-lg-4 {
+  position: relative;
+}
+
+/* Force Sidebar to appear FIRST on mobile screens */
+@media (max-width: 991.98px) {
+  .tour-single .row {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Target the sidebar column and force it to the top */
+  .tour-single .col-lg-4 {
+    order: 1 !important;
+  }
+
+  /* Target the main content column and push it below the form */
+  .tour-single .col-lg-8 {
+    order: 2 !important;
+  }
+}
+.tour-single .sidebar {
+  position: sticky;
+  top: 100px; /* Adjust this value depending on your header height */
+  z-index: 99;
+}
+
+/* Quick Action Buttons Wrapper */
+.sidebar-action-btns {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* Base style for custom buttons */
+.sidebar-action-btns .sidebar-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 15px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  text-align: center;
+  color: #fff;
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+
+/* WhatsApp Button */
+.sidebar-btn.whatsapp-btn {
+  background-color: #25d366;
+}
+
+.sidebar-btn.whatsapp-btn:hover {
+  background-color: #1ebe5d;
+  color: #fff;
+}
+
+/* Call Button */
+.sidebar-btn.call-btn {
+  background-color: var(--theme-color);
+}
+
+.sidebar-btn.call-btn:hover {
+  background-color: var(--theme-color2, #0d6efd);
+  color: #fff;
+}
+
+
+
+/* Modern Trust Card Styling */
+.sidebar-trust-card {
+    background: #f8f9fa;
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.sidebar-trust-card .trust-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.sidebar-trust-card .trust-item:last-child {
+    margin-bottom: 0;
+}
+
+.sidebar-trust-card .trust-icon {
+    width: 35px;
+    height: 35px;
+    background: rgba(var(--theme-color-rgb, 13, 110, 253), 0.1);
+    color: var(--theme-color, #0d6efd);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.sidebar-trust-card .trust-content h6 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 2px;
+    color: #222;
+}
+
+.sidebar-trust-card .trust-content p {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 0;
+    line-height: 1.4;
+}
+
+.trust-footer-note {
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.trust-footer-note p {
+    font-size: 11px;
+    color: #777;
+    margin-bottom: 0;
+    line-height: 1.4;
+}
+
+.trust-footer-note i {
+    color: var(--theme-color, #0d6efd);
+    margin-right: 4px;
 }
 
 /* tour category*/
@@ -7038,6 +7187,29 @@ label {
   .activity-slider.owl-theme .owl-nav .owl-prev {
     left: -4px;
   }
+  /* 1. Take up nearly full screen width */
+  .activity-area .activity-item {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 10px; /* Add small side padding so it doesn't touch screen edges */
+  }
+
+  /* 2. Round the outer container corners */
+  .activity-area .activity-img {
+    border-radius: 25px; /* Adjust this value for more/less roundness */
+    overflow: hidden; /* Crucial: This clips the image and inner elements to the rounded corners */
+    height: 380px; /* Maintain a fixed height for the card */
+    background-color: #FFF8EE; /* Fallback background color */
+    position: relative;
+  }
+
+  /* 3. Ensure image inside is rounded and fits perfectly */
+  .activity-area .activity-img .ani-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Ensures full image is visible, no cropping */
+    border-radius: 25px; /* Ensure inner image also has the rounded corners */
+  }
 }
 .activity-slider.owl-theme .owl-nav .owl-next {
   right: -15px;
@@ -7214,21 +7386,31 @@ label {
   border-radius: 35px;
   background: var(--color-white);
 }
-@media all and (max-width: 991px) {
-  .banner-item {
-    flex-direction: column;
+@media all and (max-width: 767px) {
+  /* 1. Use 100% width with symmetric horizontal padding for perfect side spacing */
+  .banner-area2 .banner-item {
+    width: 100%;
+    max-width: 360px; /* Adjust this to control how wide the card gets */
+    margin: 0 auto 20px auto;
+    padding: 0 15px; /* Creates proper, equal spacing on both sides */
   }
-}
-.banner-img img {
-  width: 300px;
-  height: 170px;
-  -o-object-fit: cover;
-  object-fit: cover;
-  border-radius: 35px 0 0 35px;
-}
-@media all and (max-width: 991px) {
-  .banner-img img {
-    border-radius: 35px 35px 0 0;
+
+  /* 2. Let the image container scale naturally */
+  .banner-area2 .banner-img {
+    height: auto !important;
+    background-color: transparent !important;
+    display: block;
+    overflow: hidden;
+    border-radius: 20px;
+  }
+
+  /* 3. Display the image fully and cleanly */
+  .banner-area2 .banner-img img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    border-radius: 20px !important;
   }
 }
 .banner-content {
@@ -7392,6 +7574,7 @@ label {
 .banner-img-wrap .img-item.active img {
   border-radius: 50px;
 }
+
 
 /*====================
 48. Download css
