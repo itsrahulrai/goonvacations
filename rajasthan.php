@@ -10,16 +10,16 @@ ob_start();
 <!-- breadcrumb -->
 <div class="site-breadcrumb" style="background: url(assets/img/breadcrumb/01.png)">
     <div class="container">
-        <h3 class="breadcrumb-title">Bali</h3>
+        <h3 class="breadcrumb-title">Rajasthan</h3>
         <ul class="breadcrumb-menu">
             <li><a href="index.php">Home</a></li>
-            <li class="active">Bali</li>
+            <li class="active">Rajasthan</li>
         </ul>
     </div>
 </div>
 <!-- breadcrumb end -->
 
- <!-- tour-single -->
+<!-- tour-single -->
 <div class="tour-single py-120">
     <div class="container">
         <!-- Added g-4 g-lg-5 for proper spacing -->
@@ -35,8 +35,8 @@ ob_start();
                     </div>
                     <div class="tour-single-top">
                         <div class="top-info">
-                            <h4 class="title">Thailand</h4>
-                            <p class="location"><i class="far fa-location-dot"></i> Thailand (Land of Smiles)</p>
+                            <h4 class="title">Rajasthan</h4>
+                            <p class="location"><i class="far fa-location-dot"></i> Rajasthan (Land of Royal Heritage & Palaces)</p>
                         </div>
                     </div>
                     <div class="tour-single-info">
@@ -48,7 +48,7 @@ ob_start();
                                     </div>
                                     <div class="content">
                                         <h6>Duration</h6>
-                                        <span>7 Days</span>
+                                        <span>6 Days</span>
                                     </div>
                                 </div>
                             </div>
@@ -81,7 +81,7 @@ ob_start();
                                     </div>
                                     <div class="content">
                                         <h6>Tour Type</h6>
-                                        <span>Holiday / Adventure</span>
+                                        <span>Royal / Heritage</span>
                                     </div>
                                 </div>
                             </div>
@@ -90,25 +90,24 @@ ob_start();
                     <div class="tour-details">
                         <h4 class="mb-3">Description</h4>
                         <p>
-                            Explore Thailand with Go On Vacations – A Unit of Govindama Enterprises. Thailand, the "Land of Smiles," is a dream destination for travelers seeking a perfect blend of culture, adventure, and relaxation. Go On Vacations brings you an unforgettable Thailand tour, crafted to offer a seamless and luxurious travel experience.
+                            Rajasthan, the land of royal heritage, vibrant culture, and stunning landscapes, is one of India’s most sought-after travel destinations. Whether you are fascinated by majestic palaces, historic forts, golden deserts, or colorful festivals, Rajasthan offers an unforgettable experience. Go On Vacations – A Unit of Govindama Enterprises brings you the best of Rajasthan through meticulously crafted tour packages that cater to every traveler’s needs.
                         </p>
-                        <p class="mt-3">
-                            Thailand is known for its stunning beaches, vibrant nightlife, rich culture, and exotic cuisine. Whether you want to explore the bustling streets of Bangkok, relax on the pristine beaches of Phuket, or immerse yourself in the historic charm of Chiang Mai, Thailand has something for everyone.
-                        </p>
-                        <div class="tour-highlight">
-                            <h5>Our Exclusive Thailand Tour Packages</h5>
+                        <div class="tour-highlight mt-4">
+                            <h5>Top Destinations to Explore in Rajasthan</h5>
                             <div class="row">
                                 <div class="col-lg-12">
                                     <ul class="list">
-                                        <li>Bangkok & Pattaya Tour</li>
-                                        <li>Phuket & Krabi Tour</li>
-                                        <li>Chiang Mai & Chiang Rai Cultural Tour</li>
+                                        <li><strong>Jaipur</strong> – The Pink City, known for its majestic forts and royal palaces.</li>
+                                        <li><strong>Udaipur</strong> – The City of Lakes, offering romantic boat rides and scenic views.</li>
+                                        <li><strong>Jaisalmer</strong> – The Golden City, famous for desert safaris and grand sandstone architecture.</li>
+                                        <li><strong>Jodhpur</strong> – The Blue City, dominated by the magnificent Mehrangarh Fort.</li>
+                                        <li><strong>Pushkar & Ajmer</strong> – Spiritual hubs renowned for the holy lake and sacred shrines.</li>
                                     </ul>
                                 </div>
                             </div>
                         </div>
                         <div class="tour-highlight mt-4">
-                            <h5>Highlights</h5>
+                            <h5>Why Book with Go On Vacations?</h5>
                             <div class="row">
                                 <div class="col-lg-6">
                                     <ul class="list">
@@ -121,7 +120,7 @@ ob_start();
                                     <ul class="list">
                                         <li>Guided Sightseeing Tours</li>
                                         <li>24/7 Travel Assistance</li>
-                                        <li>Explore Culture, Beaches & Nightlife</li>
+                                        <li>Royal Heritage Experience</li>
                                     </ul>
                                 </div>
                             </div>
@@ -131,10 +130,10 @@ ob_start();
                                 <div class="list-included">
                                     <h5>Included</h5>
                                     <ul class="list">
-                                        <li>Accommodation</li>
-                                        <li>Local Transportation</li>
+                                        <li>Heritage Hotel Accommodation</li>
+                                        <li>Private Cab Transport & Transfers</li>
                                         <li>Guided Sightseeing Tours</li>
-                                        <li>Comfortable Transport & Transfers</li>
+                                        <li>Desert Safari & Cultural Program</li>
                                         <li>24/7 Travel Assistance</li>
                                     </ul>
                                 </div>
@@ -143,8 +142,8 @@ ob_start();
                                 <div class="list-notincluded">
                                     <h5>Not Included</h5>
                                     <ul class="list">
-                                        <li>Airfare (Unless specified)</li>
-                                        <li>Entrance Fees</li>
+                                        <li>Airfare or Train Fare</li>
+                                        <li>Monument Entry Fees & Camera Charges</li>
                                         <li>Guide Gratuity</li>
                                         <li>Food And Drinks (Not in package)</li>
                                         <li>Personal Expenses</li>
@@ -158,41 +157,31 @@ ob_start();
                         <div class="itinerary-content-box">
                             <div class="itinerary-single-box">
                                 <span>01</span>
-                                <img src="assets/img/tour/01.jpg" alt="" />
                                 <h4>09:00AM - 12:00PM</h4>
-                                <h3>DAY 01 - Bangkok City & Temple Tour</h3>
+                                <h3>DAY 01 - Arrival & Jaipur (Pink City) Sightseeing</h3>
                                 <p>
-                                    Arrive in Bangkok and begin your journey with a tour of Thailand's iconic cultural landmarks, vibrant street markets, and famous temples.
+                                    Arrive in Jaipur, check into your heritage hotel, and explore majestic forts, palaces, and vibrant local markets.
                                 </p>
                             </div>
                             <div class="itinerary-single-box">
                                 <span>02</span>
-                                <img src="assets/img/tour/02.jpg" alt="" />
                                 <h4>09:00AM - 12:00PM</h4>
-                                <h3>DAY 02 - Pattaya Exploration & Coral Island</h3>
+                                <h3>DAY 02 - Udaipur (City of Lakes) & Jodhpur</h3>
                                 <p>
-                                    Head towards Pattaya to enjoy pristine beach views, water activities, and the scenic beauty of Coral Island.
+                                    Experience the romantic lakes of Udaipur and the magnificent blue-hued alleys and forts of Jodhpur.
                                 </p>
                             </div>
                             <div class="itinerary-single-box pb-0">
                                 <span>03</span>
-                                <img src="assets/img/tour/03.jpg" alt="" />
                                 <h4>09:00AM - 12:00PM</h4>
-                                <h3>DAY 03 - Leisure & Departure</h3>
+                                <h3>DAY 03 - Jaisalmer Desert Safari & Departure</h3>
                                 <p>
-                                    Spend your final morning shopping for local souvenirs or relaxing before your seamless transfer for departure.
+                                    Enjoy an exciting camel safari amidst the golden dunes of Jaisalmer before concluding your royal journey.
                                 </p>
                             </div>
                         </div>
                     </div>
-                    <div class="contact-map">
-                        <h4 class="mb-4">Location Map</h4>
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.568449915998!2d100.501765074856!3d13.756330886637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29911g74780cdb%3A0x85038f29d20c5d2b!2sBangkok%2C%20Thailand!5e0!3m2!1sen!2sbd!4v1619410634508!5m2!1sen!2s"
-                            style="border: 0"
-                            allowfullscreen=""
-                            loading="lazy"></iframe>
-                    </div>
+                   
                     <div class="faq-area pt-40">
                         <h4 class="mb-4">FAQ - General Tour Information</h4>
                         <div class="faq-content">
@@ -212,12 +201,12 @@ ob_start();
                                 <div class="accordion-item">
                                     <h4 class="accordion-header" id="headingTwo">
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
-                                            <span><i class="far fa-question"></i></span> What Packages Are Available for Thailand?
+                                            <span><i class="far fa-question"></i></span> What are the top destinations included in Rajasthan?
                                         </button>
                                     </h4>
                                     <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                                         <div class="accordion-body">
-                                            We offer exclusive packages including Bangkok & Pattaya Tour, Phuket & Krabi Tour, and Chiang Mai & Chiang Rai Cultural Tour.
+                                            Our Rajasthan tour covers Jaipur (The Pink City), Udaipur (The City of Lakes), Jaisalmer (The Golden City), Jodhpur (The Blue City), and Pushkar & Ajmer.
                                         </div>
                                     </div>
                                 </div>
@@ -228,7 +217,7 @@ ob_start();
                                             type="button"
                                             data-bs-toggle="collapse"
                                             data-bs-target="#collapseThree">
-                                            <span><i class="far fa-question"></i></span> How Can I Book My Thailand Adventure?
+                                            <span><i class="far fa-question"></i></span> How Can I Book My Rajasthan Tour?
                                         </button>
                                     </h4>
                                     <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
@@ -271,9 +260,10 @@ ob_start();
                                                 <i class="far fa-location-dot"></i>
                                                 <select class="select" data-slim-search="true" name="destination">
                                                     <option value="">Destination</option>
-                                                    <option value="1">Bangkok & Pattaya</option>
-                                                    <option value="2">Phuket & Krabi</option>
-                                                    <option value="3">Chiang Mai & Chiang Rai</option>
+                                                    <option value="1">Jaipur & Udaipur Royal Tour</option>
+                                                    <option value="2">Jaisalmer Desert Safari Package</option>
+                                                    <option value="3">Jodhpur & Pushkar Heritage Tour</option>
+                                                    <option value="4">Complete Rajasthan Grand Tour</option>
                                                 </select>
                                             </div>
                                         </div>
@@ -284,11 +274,10 @@ ob_start();
                                                 <i class="far fa-backpack"></i>
                                                 <select class="select" data-slim-search="true" name="tour-type">
                                                     <option value="">Tour Type</option>
-                                                    <option value="1">Family Tour</option>
-                                                    <option value="2">Honeymoon Tour</option>
-                                                    <option value="3">Group Tour</option>
-                                                    <option value="4">Adventure Tour</option>
-                                                    <option value="5">Solo Tour</option>
+                                                    <option value="1">Heritage Tour</option>
+                                                    <option value="2">Family Holiday</option>
+                                                    <option value="3">Romantic Getaway</option>
+                                                    <option value="4">Adventure / Desert Safari</option>
                                                 </select>
                                             </div>
                                         </div>
@@ -328,7 +317,7 @@ ob_start();
 
                     <!-- WhatsApp & Call Action Buttons -->
                     <div class="sidebar-action-btns">
-                        <a href="https://wa.me/919289985380?text=I%20am%20interested%20in%20the%20Thailand%20Tour%20package" target="_blank" class="sidebar-btn whatsapp-btn">
+                        <a href="https://wa.me/919289985380?text=I%20am%20interested%20in%20the%20Rajasthan%20Tour%20package" target="_blank" class="sidebar-btn whatsapp-btn">
                             <i class="fab fa-whatsapp"></i> WhatsApp
                         </a>
                         <a href="tel:+919289985380" class="sidebar-btn call-btn">

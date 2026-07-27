@@ -19,7 +19,7 @@ ob_start();
 </div>
 <!-- breadcrumb end -->
 
- <!-- tour-single -->
+<!-- tour-single -->
 <div class="tour-single py-120">
     <div class="container">
         <!-- Added g-4 g-lg-5 for proper spacing -->
@@ -35,8 +35,8 @@ ob_start();
                     </div>
                     <div class="tour-single-top">
                         <div class="top-info">
-                            <h4 class="title">Thailand</h4>
-                            <p class="location"><i class="far fa-location-dot"></i> Thailand (Land of Smiles)</p>
+                            <h4 class="title">Bali</h4>
+                            <p class="location"><i class="far fa-location-dot"></i> Bali (Island of the Gods)</p>
                         </div>
                     </div>
                     <div class="tour-single-info">
@@ -90,19 +90,19 @@ ob_start();
                     <div class="tour-details">
                         <h4 class="mb-3">Description</h4>
                         <p>
-                            Explore Thailand with Go On Vacations – A Unit of Govindama Enterprises. Thailand, the "Land of Smiles," is a dream destination for travelers seeking a perfect blend of culture, adventure, and relaxation. Go On Vacations brings you an unforgettable Thailand tour, crafted to offer a seamless and luxurious travel experience.
+                            Explore Bali with Go On Vacations – A Unit of Govindama Enterprises. Bali, the enchanting island of Indonesia, is a dream destination for travelers seeking a perfect blend of adventure, relaxation, and cultural experiences. Go On Vacations brings you meticulously planned Bali Tour Packages that allow you to explore the beauty and charm of this tropical paradise most seamlessly and memorably.
                         </p>
                         <p class="mt-3">
-                            Thailand is known for its stunning beaches, vibrant nightlife, rich culture, and exotic cuisine. Whether you want to explore the bustling streets of Bangkok, relax on the pristine beaches of Phuket, or immerse yourself in the historic charm of Chiang Mai, Thailand has something for everyone.
+                            Bali is known for its pristine beaches, lush green rice terraces, rich heritage, and vibrant nightlife. Whether you are a honeymooner looking for romantic getaways, an adventure seeker eager to surf the waves, or a culture enthusiast wishing to explore ancient temples, Bali has something for everyone.
                         </p>
                         <div class="tour-highlight">
-                            <h5>Our Exclusive Thailand Tour Packages</h5>
+                            <h5>Our Exclusive Bali Tour Packages</h5>
                             <div class="row">
                                 <div class="col-lg-12">
                                     <ul class="list">
-                                        <li>Bangkok & Pattaya Tour</li>
-                                        <li>Phuket & Krabi Tour</li>
-                                        <li>Chiang Mai & Chiang Rai Cultural Tour</li>
+                                        <li>Kuta & Seminyak Beach Tour</li>
+                                        <li>Ubud Cultural & Nature Retreat</li>
+                                        <li>Nusa Penida Island Tour</li>
                                     </ul>
                                 </div>
                             </div>
@@ -112,16 +112,16 @@ ob_start();
                             <div class="row">
                                 <div class="col-lg-6">
                                     <ul class="list">
-                                        <li>Customized Itineraries</li>
-                                        <li>Comfortable Transport & Transfers</li>
-                                        <li>Best-in-class Accommodation</li>
+                                        <li>Exotic Beaches & Water Adventures</li>
+                                        <li>Cultural & Heritage Exploration</li>
+                                        <li>Nature & Serenity</li>
                                     </ul>
                                 </div>
                                 <div class="col-lg-6">
                                     <ul class="list">
                                         <li>Guided Sightseeing Tours</li>
                                         <li>24/7 Travel Assistance</li>
-                                        <li>Explore Culture, Beaches & Nightlife</li>
+                                        <li>Customized Itineraries</li>
                                     </ul>
                                 </div>
                             </div>
@@ -158,41 +158,31 @@ ob_start();
                         <div class="itinerary-content-box">
                             <div class="itinerary-single-box">
                                 <span>01</span>
-                                <img src="assets/img/tour/01.jpg" alt="" />
                                 <h4>09:00AM - 12:00PM</h4>
-                                <h3>DAY 01 - Bangkok City & Temple Tour</h3>
+                                <h3>DAY 01 - Arrival & Beach Sunset</h3>
                                 <p>
-                                    Arrive in Bangkok and begin your journey with a tour of Thailand's iconic cultural landmarks, vibrant street markets, and famous temples.
+                                    Arrive in Bali and begin your journey with a scenic coastal tour, relaxing beach views, and an amazing sunset.
                                 </p>
                             </div>
                             <div class="itinerary-single-box">
                                 <span>02</span>
-                                <img src="assets/img/tour/02.jpg" alt="" />
                                 <h4>09:00AM - 12:00PM</h4>
-                                <h3>DAY 02 - Pattaya Exploration & Coral Island</h3>
+                                <h3>DAY 02 - Ubud Cultural & Nature Tour</h3>
                                 <p>
-                                    Head towards Pattaya to enjoy pristine beach views, water activities, and the scenic beauty of Coral Island.
+                                    Head towards Ubud to explore lush green rice terraces, traditional art markets, and sacred cultural landmarks.
                                 </p>
                             </div>
                             <div class="itinerary-single-box pb-0">
                                 <span>03</span>
-                                <img src="assets/img/tour/03.jpg" alt="" />
                                 <h4>09:00AM - 12:00PM</h4>
-                                <h3>DAY 03 - Leisure & Departure</h3>
+                                <h3>DAY 03 - Island Excursion & Departure</h3>
                                 <p>
-                                    Spend your final morning shopping for local souvenirs or relaxing before your seamless transfer for departure.
+                                    Spend your final morning exploring crystal-clear island waters or shopping before your seamless transfer for departure.
                                 </p>
                             </div>
                         </div>
                     </div>
-                    <div class="contact-map">
-                        <h4 class="mb-4">Location Map</h4>
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.568449915998!2d100.501765074856!3d13.756330886637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29911g74780cdb%3A0x85038f29d20c5d2b!2sBangkok%2C%20Thailand!5e0!3m2!1sen!2sbd!4v1619410634508!5m2!1sen!2s"
-                            style="border: 0"
-                            allowfullscreen=""
-                            loading="lazy"></iframe>
-                    </div>
+                   
                     <div class="faq-area pt-40">
                         <h4 class="mb-4">FAQ - General Tour Information</h4>
                         <div class="faq-content">
@@ -212,12 +202,12 @@ ob_start();
                                 <div class="accordion-item">
                                     <h4 class="accordion-header" id="headingTwo">
                                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
-                                            <span><i class="far fa-question"></i></span> What Packages Are Available for Thailand?
+                                            <span><i class="far fa-question"></i></span> What Packages Are Available for Bali?
                                         </button>
                                     </h4>
                                     <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                                         <div class="accordion-body">
-                                            We offer exclusive packages including Bangkok & Pattaya Tour, Phuket & Krabi Tour, and Chiang Mai & Chiang Rai Cultural Tour.
+                                            We offer exclusive packages including Kuta & Seminyak Beach Tour, Ubud Cultural & Nature Retreat, and Nusa Penida Island Tour.
                                         </div>
                                     </div>
                                 </div>
@@ -228,7 +218,7 @@ ob_start();
                                             type="button"
                                             data-bs-toggle="collapse"
                                             data-bs-target="#collapseThree">
-                                            <span><i class="far fa-question"></i></span> How Can I Book My Thailand Adventure?
+                                            <span><i class="far fa-question"></i></span> How Can I Book My Bali Adventure?
                                         </button>
                                     </h4>
                                     <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
@@ -271,9 +261,9 @@ ob_start();
                                                 <i class="far fa-location-dot"></i>
                                                 <select class="select" data-slim-search="true" name="destination">
                                                     <option value="">Destination</option>
-                                                    <option value="1">Bangkok & Pattaya</option>
-                                                    <option value="2">Phuket & Krabi</option>
-                                                    <option value="3">Chiang Mai & Chiang Rai</option>
+                                                    <option value="1">Kuta & Seminyak</option>
+                                                    <option value="2">Ubud Retreat</option>
+                                                    <option value="3">Nusa Penida Island</option>
                                                 </select>
                                             </div>
                                         </div>
@@ -328,7 +318,7 @@ ob_start();
 
                     <!-- WhatsApp & Call Action Buttons -->
                     <div class="sidebar-action-btns">
-                        <a href="https://wa.me/919289985380?text=I%20am%20interested%20in%20the%20Thailand%20Tour%20package" target="_blank" class="sidebar-btn whatsapp-btn">
+                        <a href="https://wa.me/919289985380?text=I%20am%20interested%20in%20the%20Bali%20Tour%20package" target="_blank" class="sidebar-btn whatsapp-btn">
                             <i class="fab fa-whatsapp"></i> WhatsApp
                         </a>
                         <a href="tel:+919289985380" class="sidebar-btn call-btn">
