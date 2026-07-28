@@ -156,7 +156,6 @@ ob_start();
                         <div class="itinerary-content-box">
                             <div class="itinerary-single-box">
                                 <span>01</span>
-                                <img src="assets/img/tour/01.jpg" alt="" />
                                 <h4>09:00AM - 12:00PM</h4>
                                 <h3>DAY 01 - Bangkok City & Temple Tour</h3>
                                 <p>
@@ -165,7 +164,6 @@ ob_start();
                             </div>
                             <div class="itinerary-single-box">
                                 <span>02</span>
-                                <img src="assets/img/tour/02.jpg" alt="" />
                                 <h4>09:00AM - 12:00PM</h4>
                                 <h3>DAY 02 - Pattaya Exploration & Coral Island</h3>
                                 <p>
@@ -174,7 +172,6 @@ ob_start();
                             </div>
                             <div class="itinerary-single-box pb-0">
                                 <span>03</span>
-                                <img src="assets/img/tour/03.jpg" alt="" />
                                 <h4>09:00AM - 12:00PM</h4>
                                 <h3>DAY 03 - Leisure & Departure</h3>
                                 <p>
@@ -183,14 +180,7 @@ ob_start();
                             </div>
                         </div>
                     </div>
-                    <div class="contact-map">
-                        <h4 class="mb-4">Location Map</h4>
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.568449915998!2d100.501765074856!3d13.756330886637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29911g74780cdb%3A0x85038f29d20c5d2b!2sBangkok%2C%20Thailand!5e0!3m2!1sen!2sbd!4v1619410634508!5m2!1sen!2s"
-                            style="border: 0"
-                            allowfullscreen=""
-                            loading="lazy"></iframe>
-                    </div>
+                  
                     <div class="faq-area pt-40">
                         <h4 class="mb-4">FAQ - General Tour Information</h4>
                         <div class="faq-content">
@@ -253,114 +243,9 @@ ob_start();
                 </div>
             </div>
 
-            <!-- Sidebar Column: Appears SECOND on mobile (order-2), SECOND on large screens (order-lg-2) -->
-            <div class="col-lg-4 order-2 order-lg-2">
-                <div class="sidebar">
-                    <div class="price">
-                        <h4 class="price-tag">Bestseller</h4>
-                    </div>
-                    <div class="booking-form mt-0">
-                        <div class="booking-form-wrap">
-                            <form action="#">
-                                <div class="row g-3">
-                                    <div class="col-lg-12">
-                                        <div class="form-group">
-                                            <div class="form-icon">
-                                                <i class="far fa-location-dot"></i>
-                                                <select class="select" data-slim-search="true" name="destination">
-                                                    <option value="">Destination</option>
-                                                    <option value="1">Bangkok & Pattaya</option>
-                                                    <option value="2">Phuket & Krabi</option>
-                                                    <option value="3">Chiang Mai & Chiang Rai</option>
-                                                </select>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-12">
-                                        <div class="form-group">
-                                            <div class="form-icon">
-                                                <i class="far fa-backpack"></i>
-                                                <select class="select" data-slim-search="true" name="tour-type">
-                                                    <option value="">Tour Type</option>
-                                                    <option value="1">Family Tour</option>
-                                                    <option value="2">Honeymoon Tour</option>
-                                                    <option value="3">Group Tour</option>
-                                                    <option value="4">Adventure Tour</option>
-                                                    <option value="5">Solo Tour</option>
-                                                </select>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-12">
-                                        <div class="form-group">
-                                            <div class="form-icon">
-                                                <i class="far fa-calendar-range"></i>
-                                                <input
-                                                    type="text"
-                                                    class="form-control date-picker"
-                                                    data-datetime="true"
-                                                    name="tour-date"
-                                                    placeholder="Pick Up Date & Time" />
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-12">
-                                        <div class="form-group">
-                                            <div class="form-icon">
-                                                <i class="far fa-user-tie-hair"></i>
-                                                <select class="select" data-slim-search="true" name="guest">
-                                                    <option value="">Your Guest</option>
-                                                    <option value="1">Guest 01</option>
-                                                    <option value="2">Guest 02</option>
-                                                    <option value="3">Guest 03</option>
-                                                    <option value="4">Guest 04</option>
-                                                    <option value="5">Guest 05</option>
-                                                </select>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </form>
-                        </div>
-                    </div>
+            <!-- Sidebar Book on WhatsApp -->
+            <?php include_once 'includes/support-sidebar.php'; ?>
 
-                    <!-- WhatsApp & Call Action Buttons -->
-                    <div class="sidebar-action-btns">
-                        <a href="https://wa.me/919289985380?text=I%20am%20interested%20in%20the%20Thailand%20Tour%20package" target="_blank" class="sidebar-btn whatsapp-btn">
-                            <i class="fab fa-whatsapp"></i> WhatsApp
-                        </a>
-                        <a href="tel:+919289985380" class="sidebar-btn call-btn">
-                            <i class="fas fa-phone-alt"></i> Call Us
-                        </a>
-                    </div>
-
-                    <div class="sidebar-trust-card mt-4">
-                        <div class="trust-header">
-                            <div class="trust-item">
-                                <div class="trust-icon">
-                                    <i class="far fa-shield-check"></i>
-                                </div>
-                                <div class="trust-content">
-                                    <h6>Best Price Guaranteed</h6>
-                                    <p>Found a lower price? We’ll match it.</p>
-                                </div>
-                            </div>
-                            <div class="trust-item">
-                                <div class="trust-icon">
-                                    <i class="far fa-receipt"></i>
-                                </div>
-                                <div class="trust-content">
-                                    <h6>No Hidden Charges</h6>
-                                    <p>Transparent pricing, what you see is what you pay.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="trust-footer-note">
-                            <p><i class="far fa-circle-info"></i> *Prices are subject to change based on availability and travel dates.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
         </div>
     </div>
