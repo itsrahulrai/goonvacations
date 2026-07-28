@@ -1,7 +1,7 @@
 <?php
-$title = 'Visa Assistance & Documentation Services | Go On Vacations';
-$description = 'Get complete visa assistance for tourist, business, student, and work visas with Go On Vacations - expert consultancy and hassle-free processing.';
-$keywords = 'Visa Services, Visa Assistance, Tourist Visa, Business Visa, Student Visa, Work Visa, Go On Vacations';
+$title = 'Holiday & Tour Packages | Go On Vacations';
+$description = 'Explore exciting domestic and international holiday tour packages with Go On Vacations - customized itineraries, expert assistance, and hassle-free booking.';
+$keywords = 'Tour Packages, Holiday Packages, Travel Packages, Dubai Holiday Special, Southeast Asia Explorer, Go On Vacations';
 
 ob_start();
 ?>
@@ -9,10 +9,10 @@ ob_start();
 <!-- breadcrumb -->
 <div class="site-breadcrumb" style="background: url(assets/img/breadcrumb/01.png)">
     <div class="container">
-        <h3 class="breadcrumb-title">Visa Services</h3>
+        <h3 class="breadcrumb-title">Packages</h3>
         <ul class="breadcrumb-menu">
             <li><a href="index.php">Home</a></li>
-            <li class="active">Visa Services</li>
+            <li class="active">Packages</li>
         </ul>
     </div>
 </div>
@@ -32,22 +32,22 @@ ob_start();
                         <div class="top-info w-100">
                             <!-- Subtitle / Category Badge -->
                             <span class="badge mb-2 px-3 py-2 text-uppercase">
-                                Visa
+                                Tour Packages
                             </span>
 
                             <!-- Main Heading -->
                             <h3 class="title mb-2">
-                                Visa Services by Go On Vacations – A Unit of Govindama Enterprises
+                                Holiday & Tour Packages by Go On Vacations – A Unit of Govindama Enterprises
                             </h3>
 
                             <!-- Location / Meta -->
                             <div class="location">
-                                <i class="fas fa-map-marker-alt me-1"></i> International Destinations
+                                <i class="fas fa-map-marker-alt me-1"></i> International & Domestic Destinations
                             </div>
 
                             <!-- Description -->
                             <p class="text-muted mt-2 mb-0" style="font-size: 0.95rem; line-height: 1.6;">
-                                Planning an international trip involves multiple steps, and one of the most crucial aspects is obtaining a visa. At Go On Vacations – A Unit of Govindama Enterprises, we specialize in providing hassle-free and efficient visa services to make your travel experience smooth and stress-free. Whether you are traveling for leisure, business, study, or work, our expert team ensures a seamless visa application process tailored to your needs.
+                                Planning your dream holiday involves crafting the perfect itinerary, and we are here to make it effortless. At Go On Vacations – A Unit of Govindama Enterprises, we specialize in offering custom-tailored travel and tour packages designed for leisure, adventure, and family getaways. Explore our curated packages below and let our expert team ensure a seamless travel experience.
                             </p>
                         </div>
                     </div>
@@ -55,52 +55,47 @@ ob_start();
                     <!-- Featured Tour Banner Image -->
                     <div class="tour-single-image mb-3 mb-md-4">
                         <div class="rounded-4 overflow-hidden shadow-sm border bg-white p-2 text-center">
-                            <img src="assets/img/visa/01.png" alt="Visa Services" class="img-fluid rounded-3 w-100 h-auto object-fit-contain">
+                            <img src="assets/img/visa/01.png" alt="Tour Packages" class="img-fluid rounded-3 w-100 h-auto object-fit-contain">
                         </div>
                     </div>
 
                     <div class="tour-details">
 
-                        <!-- Section 1: Overview & Highlights -->
+                        <!-- Section: Featured Travel Packages -->
                         <div class="tour-highlight p-3 rounded-3 shadow-sm border bg-white mb-3">
-                            <h4 class="mb-2" style="color: var(--color-dark, #0c1b33);">Overview & Highlights</h4>
-                            <p class="text-muted mb-0">
-                                Navigate complex immigration requirements with ease. Our dedicated visa consultancy provides precise documentation guidance, status tracking, and end-to-end support for all your international travel credentials.
-                            </p>
-                        </div>
+                            <h4 class="mb-3" style="color: var(--color-dark, #0c1b33);">Featured Travel Packages</h4>
+                            <div class="row g-4">
 
-                        <!-- Section 2: Visa Categories -->
-                        <div class="tour-highlight p-3 rounded-3 shadow-sm border bg-white mb-3 list-included">
-                            <h4 class="mb-2" style="color: var(--color-dark, #0c1b33);">Comprehensive Visa Solutions</h4>
-                            <p class="text-muted mb-2">
-                                We handle applications and processing support across various categories, including:
-                            </p>
-                            <ul class="list mb-0 text-muted">
-                                <li><strong>Tourist / Visitor Visas:</strong> Quick processing for leisure holidays and family visits.</li>
-                                <li><strong>Business Visas:</strong> Streamlined documentation for corporate trips, meetings, and conferences.</li>
-                                <li><strong>Student Visas:</strong> Guidance for international education programs and academic pursuits.</li>
-                                <li><strong>Work Visas:</strong> Professional assistance for employment and skilled migration abroad.</li>
-                            </ul>
-                        </div>
+                                <!-- Travel Package Card 1 -->
+                                <div class="col-12 col-md-6">
+                                    <div class="p-3 border rounded-4 h-100 d-flex flex-column justify-content-between bg-white shadow-hover transition-all">
+                                        <div>
+                                            <span class="badge bg-danger mb-2 px-2.5 py-1.5 rounded-pill small fw-bold"><i class="fas fa-fire me-1"></i> Trending</span>
+                                            <h5 class="fw-bold text-dark fs-5 mb-2">Dubai Holiday Special</h5>
+                                            <p class="text-muted small mb-3" style="line-height: 1.6;">Includes 4-star luxury hotel stays, private airport transfers, thrilling desert safaris, and complete visa assistance.</p>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between mt-3 pt-3 border-top">
+                                            <span class="text-success fw-bold small"><i class="fas fa-check-circle me-1"></i> Custom Itinerary</span>
+                                            <a href="https://wa.me/7050690034?text=Hi%2C%20I%20am%20interested%20in%20the%20Dubai%20Holiday%20Special%20Travel%20Package" target="_blank" class="btn btn-sm btn-success rounded-pill px-3 fw-bold shadow-sm">Book Package</a>
+                                        </div>
+                                    </div>
+                                </div>
 
-                        <!-- Why Book Section -->
-                        <div class="tour-highlight p-3 rounded-3 shadow-sm border bg-white mb-3">
-                            <h4 class="mb-2" style="color: var(--color-dark, #0c1b33);">Why Book with Go On Vacations?</h4>
-                            <p class="text-muted mb-3">At Go On Vacations – A Unit of Govindama Enterprises, we ensure a hassle-free travel experience with:</p>
-                            <div class="row g-2">
+                                <!-- Travel Package Card 2 -->
                                 <div class="col-12 col-md-6">
-                                    <ul class="list text-muted mb-0">
-                                        <li>Customized Itineraries</li>
-                                        <li>Comfortable Transport & Transfers</li>
-                                        <li>Best-in-class Accommodation</li>
-                                    </ul>
+                                    <div class="p-3 border rounded-4 h-100 d-flex flex-column justify-content-between bg-white shadow-hover transition-all">
+                                        <div>
+                                            <span class="badge bg-primary mb-2 px-2.5 py-1.5 rounded-pill small fw-bold"><i class="fas fa-gem me-1"></i> Exclusive</span>
+                                            <h5 class="fw-bold text-dark fs-5 mb-2">Southeast Asia Explorer</h5>
+                                            <p class="text-muted small mb-3" style="line-height: 1.6;">Covering Thailand and Singapore with guided city tours, premium accommodations, and seamless end-to-end processing.</p>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between mt-3 pt-3 border-top">
+                                            <span class="text-success fw-bold small"><i class="fas fa-check-circle me-1"></i> All Inclusive</span>
+                                            <a href="https://wa.me/7050690034?text=Hi%2C%20I%20am%20interested%20in%20the%20Southeast%20Asia%20Explorer%20Package" target="_blank" class="btn btn-sm btn-success rounded-pill px-3 fw-bold shadow-sm">Book Package</a>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div class="col-12 col-md-6">
-                                    <ul class="list text-muted mb-0">
-                                        <li>Guided Sightseeing Tours</li>
-                                        <li>24/7 Travel Assistance</li>
-                                    </ul>
-                                </div>
+
                             </div>
                         </div>
 
@@ -108,9 +103,9 @@ ob_start();
                         <div class="tour-highlight p-3 p-md-4 rounded-4 border shadow-sm" style="background-color: var(--theme-bg-light2, #f8f9fa);">
                             <div class="row align-items-center g-3">
                                 <div class="col-12 col-lg-7">
-                                    <h3 class="mb-2 fw-bold fs-4 fs-md-3" style="color: var(--color-dark, #0c1b33);">Contact Us for Reliable Visa Assistance</h3>
+                                    <h3 class="mb-2 fw-bold fs-4 fs-md-3" style="color: var(--color-dark, #0c1b33);">Contact Us for Unforgettable Tour Packages</h3>
                                     <p class="text-muted mb-0 lh-base" style="font-size: 0.95rem;">
-                                        At Go On Vacations – A Unit of Govindama Enterprises, we strive to make visa processing effortless and straightforward. Get in touch with us today for expert guidance and professional visa services that cater to your international travel needs.
+                                        At Go On Vacations – A Unit of Govindama Enterprises, we strive to make holiday planning effortless and exciting. Get in touch with us today for expert travel guidance and customized tour packages tailored to your preferences.
                                     </p>
                                 </div>
                                 <div class="col-12 col-lg-5">
@@ -128,7 +123,7 @@ ob_start();
                                                 </a>
                                             </li>
                                             <li class="mb-2">
-                                                <a href="https://wa.me/919289985380?text=Hi%2C%20I%20am%20interested%20in%20Visa%20Services" target="_blank" class="text-decoration-none text-dark d-flex align-items-center">
+                                                <a href="https://wa.me/7050690034?text=Hi%2C%20I%20am%20interested%20in%20Travel%20and%20Tour%20Packages" target="_blank" class="text-decoration-none text-dark d-flex align-items-center">
                                                     <span class="p-2 rounded-circle me-2 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 32px; height: 32px; background-color: rgba(37, 211, 102, 0.1); color: #25d366;">
                                                         <i class="fab fa-whatsapp fa-sm"></i>
                                                     </span>
@@ -161,7 +156,7 @@ ob_start();
                 </div>
             </div>
 
-          <!-- Sidebar Book on WhatsApp -->
+            <!-- Sidebar Book on WhatsApp -->
             <?php include_once 'includes/support-sidebar.php'; ?>
 
         </div>

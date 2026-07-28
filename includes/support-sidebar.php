@@ -102,12 +102,12 @@
         let phone = document.getElementById('wa-phone').value;
         let message = document.getElementById('wa-message').value;
 
-        let text = "*New Visa Inquiry - Go On Vacations*%0A" +
-            "----------------------------------%0A" +
-            "*Name:* " + encodeURIComponent(name) + "%0A" +
-            "*Email:* " + encodeURIComponent(email) + "%0A" +
-            "*Phone:* " + encodeURIComponent(phone) + "%0A" +
-            "*Message:* " + encodeURIComponent(message);
+       let text = "* New Visa Inquiry - Go On Vacations*%0A" +
+           "----------------------------------------%0A" +
+           "  *Name:* " + encodeURIComponent(name) + "%0A" +
+           "  *Email:* " + encodeURIComponent(email) + "%0A" +
+           "  *Phone:* " + encodeURIComponent(phone) + "%0A" +
+           "  *Message:* " + encodeURIComponent(message);
 
         let whatsappUrl = "https://wa.me/7050690034?text=" + text;
         window.open(whatsappUrl, '_blank');

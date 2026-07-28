@@ -47,8 +47,8 @@ ob_start();
                         </div>
                         <div class="content">
                             <h4>Call Us</h4>
-                            <p><a href="tel:+21234565789">– 01204907904</a></p>
-                            <p><a href="tel:+21234565789">+91-9289985380</a></p>
+                            <p><a href="tel:01204907904">– 01204907904</a></p>
+                            <p><a href="tel:+919289985380">+91-9289985380</a></p>
                         </div>
                     </div>
                     <div class="contact-info">
@@ -78,7 +78,7 @@ ob_start();
                                 <div class="form-group">
                                     <div class="form-icon">
                                         <i class="far fa-user-tie"></i>
-                                        <input type="text" class="form-control" name="name" placeholder="Your Name" required />
+                                        <input type="text" class="form-control" name="name" id="contact-name" placeholder="Your Name" required />
                                     </div>
                                 </div>
                             </div>
@@ -86,7 +86,7 @@ ob_start();
                                 <div class="form-group">
                                     <div class="form-icon">
                                         <i class="far fa-envelope"></i>
-                                        <input type="email" class="form-control" name="email" placeholder="Your Email" required />
+                                        <input type="email" class="form-control" name="email" id="contact-email" placeholder="Your Email" required />
                                     </div>
                                 </div>
                             </div>
@@ -94,13 +94,13 @@ ob_start();
                         <div class="form-group">
                             <div class="form-icon">
                                 <i class="far fa-pen"></i>
-                                <input type="text" class="form-control" name="subject" placeholder="Your Subject" required />
+                                <input type="text" class="form-control" name="subject" id="contact-subject" placeholder="Your Subject" required />
                             </div>
                         </div>
                         <div class="form-group">
                             <div class="form-icon">
                                 <i class="far fa-comment-lines"></i>
-                                <textarea name="message" cols="30" rows="5" class="form-control" placeholder="Write Your Message" required></textarea>
+                                <textarea name="message" id="contact-message" cols="30" rows="5" class="form-control" placeholder="Write Your Message" required></textarea>
                             </div>
                         </div>
                         <button type="submit" class="theme-btn">Send Message <i class="far fa-paper-plane"></i></button>
@@ -119,6 +119,28 @@ ob_start();
     </div>
 </div>
 <!-- map end -->
+
+<!-- WhatsApp Redirect Script -->
+<script>
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+
+    var name = document.getElementById('contact-name').value;
+    var email = document.getElementById('contact-email').value;
+    var subject = document.getElementById('contact-subject').value;
+    var message = document.getElementById('contact-message').value;
+
+    var whatsappNumber = '7050690034'; 
+
+    var whatsappText = "*New Contact Inquiry - Go On Vacations*%0a" +
+                       "*Name:* " + encodeURIComponent(name) + "%0a" +
+                       "*Email:* " + encodeURIComponent(email) + "%0a" +
+                       "*Subject:* " + encodeURIComponent(subject) + "%0a" +
+                       "*Message:* " + encodeURIComponent(message);
+
+    // Open WhatsApp in a new tab/window
+    window.open('https://wa.me/' + whatsappNumber + '?text=' + whatsappText, '_blank');
+});
+</script>
 
 <?php
 $content = ob_get_clean();
