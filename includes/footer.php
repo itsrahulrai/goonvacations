@@ -1,5 +1,5 @@
    <!-- footer area -->
-   <footer class="footer-area fta-2 light pb-40">
+   <footer class="footer-area fta-2 light">
        <div class="footer-shape">
            <img class="shape-1" src="assets/img/shape/05.html" alt="" />
            <img class="shape-2" src="assets/img/shape/06.html" alt="" />
@@ -7,7 +7,7 @@
        </div>
        <div class="footer-widget">
            <div class="container">
-               <div class="footer-widget-wrap pt-100 pb-70">
+               <div class="footer-widget-wrap pt-100">
                    <div class="row g-4">
                        <div class="col-lg-5">
                            <div class="footer-widget-box about-us">

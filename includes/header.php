@@ -107,7 +107,7 @@
                    <li><a class="dropdown-item" href="packages.php">Packages</a></li>
                  </ul>
                </li>
-               <li class="nav-item"><a class="nav-link" href="hotels.php">Hotels</a></li>
+               <li class="nav-item"><a class="nav-link" href="hotel-booking.php">Hotels</a></li>
                <li class="nav-item"><a class="nav-link" href="contact-us.php">Contact</a></li>
              </ul>
              <!-- nav-right -->
