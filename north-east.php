@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'North East India Tour Packages | Go On Vacations';
+$description = 'Explore the unexplored with Go On Vacations - North East India holiday packages covering Assam, Meghalaya, Sikkim, and more.';
+$keywords = 'North East India Tour Packages, North East Holiday, Meghalaya Sikkim Assam Tour, Go On Vacations';
 
 ob_start();
 ?>

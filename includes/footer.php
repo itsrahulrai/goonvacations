@@ -41,22 +41,22 @@
                                <h4 class="footer-widget-title">Company</h4>
                                <ul class="footer-list">
                                    <li>
-                                       <a href="faq.html"><i class="far fa-angle-double-right"></i>Home</a>
+                                       <a href="index.php"><i class="far fa-angle-double-right"></i>Home</a>
                                    </li>
                                    <li>
-                                       <a href="about.html"><i class="far fa-angle-double-right"></i>About Us</a>
+                                       <a href="about.php"><i class="far fa-angle-double-right"></i>About Us</a>
                                    </li>
                                    <li>
-                                       <a href="blog.html"><i class="far fa-angle-double-right"></i>Ticketing</a>
+                                       <a href="ticketing.php"><i class="far fa-angle-double-right"></i>Ticketing</a>
                                    </li>
                                    <li>
-                                       <a href="terms.html"><i class="far fa-angle-double-right"></i>Visa</a>
+                                       <a href="visa.php"><i class="far fa-angle-double-right"></i>Visa</a>
                                    </li>
                                    <li>
-                                       <a href="privacy.html"><i class="far fa-angle-double-right"></i>Packages</a>
+                                       <a href="packages.php"><i class="far fa-angle-double-right"></i>Packages</a>
                                    </li>
                                    <li>
-                                       <a href="contact.html"><i class="far fa-angle-double-right"></i>Contact Us</a>
+                                       <a href="contact-us.php"><i class="far fa-angle-double-right"></i>Contact Us</a>
                                    </li>
                                </ul>
                            </div>
@@ -66,25 +66,25 @@
                                <h4 class="footer-widget-title">Destinations</h4>
                                <ul class="footer-list">
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Thailand</a>
+                                       <a href="thailand.php"><i class="far fa-angle-double-right"></i>Thailand</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Bali</a>
+                                       <a href="bali.php"><i class="far fa-angle-double-right"></i>Bali</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Singapore</a>
+                                       <a href="singapore.php"><i class="far fa-angle-double-right"></i>Singapore</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Europe</a>
+                                       <a href="europe.php"><i class="far fa-angle-double-right"></i>Europe</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Vietnam</a>
+                                       <a href="vietnam.php"><i class="far fa-angle-double-right"></i>Vietnam</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Dubai</a>
+                                       <a href="dubai.php"><i class="far fa-angle-double-right"></i>Dubai</a>
                                    </li>
                                    <li>
-                                       <a href="tour-single.html"><i class="far fa-angle-double-right"></i>Maldives</a>
+                                       <a href="maldives.php"><i class="far fa-angle-double-right"></i>Maldives</a>
                                    </li>
                                </ul>
                            </div>

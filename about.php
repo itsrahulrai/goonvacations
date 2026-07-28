@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'About Us | Go On Vacations - A Unit of Govindama Enterprises';
+$description = 'Learn about Go On Vacations, a trusted travel agency delivering customized holiday packages, tours, cruises, and travel services across India and abroad.';
+$keywords = 'About Go On Vacations, Travel Agency India, Govindama Enterprises, Tour Operators, Trusted Travel Partner';
 
 ob_start();
 ?>
@@ -71,7 +71,7 @@ ob_start();
                                         </ul>
                                     </div>
                                 </div>
-                                <a href="about.html" class="theme-btn">About Us More<i class="fas fa-arrow-right"></i></a>
+                                <a href="contact-us.php" class="theme-btn">About Us More<i class="fas fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>

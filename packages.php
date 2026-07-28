@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Visa Services & International Travel Assistance';
-$description = 'Get reliable and efficient visa services for international travel, tourist visas, business visas, student visas, and expert consultancy with Go On Vacations.';
-$keywords = 'Visa Services, Tourist Visa, Business Visa, Student Visa, Work Visa, International Travel Agency, Go On Vacations';
+$title = 'Visa Assistance & Documentation Services | Go On Vacations';
+$description = 'Get complete visa assistance for tourist, business, student, and work visas with Go On Vacations - expert consultancy and hassle-free processing.';
+$keywords = 'Visa Services, Visa Assistance, Tourist Visa, Business Visa, Student Visa, Work Visa, Go On Vacations';
 
 ob_start();
 ?>

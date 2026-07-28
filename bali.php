@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Bali Tour Packages | Go On Vacations';
+$description = 'Discover Bali with Go On Vacations - explore Kuta, Ubud, Nusa Penida and more with customized Bali holiday packages and 24/7 travel assistance.';
+$keywords = 'Bali Tour Packages, Bali Holiday, Bali Honeymoon Package, Ubud Tour, Kuta Seminyak Tour, Go On Vacations';
 
 ob_start();
 ?>

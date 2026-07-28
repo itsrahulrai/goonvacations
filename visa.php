@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Visa Services | Go On Vacations';
+$description = 'Get fast and reliable visa services for tourist, business, student, and work visas with Go On Vacations - expert guidance for international travel.';
+$keywords = 'Visa Services, Tourist Visa, Business Visa, Student Visa, Work Visa, Go On Vacations';
 
 ob_start();
 ?>

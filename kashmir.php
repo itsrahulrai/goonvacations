@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Kashmir Tour Packages | Go On Vacations';
+$description = 'Experience paradise on earth with Go On Vacations - Kashmir holiday packages covering Srinagar, Gulmarg, Pahalgam, and Sonmarg.';
+$keywords = 'Kashmir Tour Packages, Kashmir Holiday, Srinagar Gulmarg Pahalgam Tour, Kashmir Honeymoon Package, Go On Vacations';
 
 ob_start();
 ?>

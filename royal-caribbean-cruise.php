@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Royal Caribbean Cruise Packages | Go On Vacations';
+$description = 'Sail the seas with Royal Caribbean Cruise packages from Go On Vacations - world-class entertainment, dining, and unforgettable destinations.';
+$keywords = 'Royal Caribbean Cruise, Cruise Packages, Cruise Booking, Go On Vacations';
 
 ob_start();
 ?>

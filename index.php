@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Go On Vacations | Best Travel Agency for Holiday Packages in India';
+$description = 'Book domestic and international holiday packages, cruises, hotels, visa and ticketing services with Go On Vacations, your trusted travel partner.';
+$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Honeymoon Packages, International Tours, Domestic Tours, Cruise Booking, Hotel Booking';
 
 ob_start();
 ?>
@@ -64,7 +64,7 @@ ob_start();
             <h3 class="site-title">Where Will You Go Next?</h3>
           </div>
           <div>
-            <a href="tour.html" class="theme-btn">Explore Tours<i class="fas fa-arrow-right"></i></a>
+            <a href="packages.php" class="theme-btn">Explore Tours<i class="fas fa-arrow-right"></i></a>
           </div>
         </div>
       </div>
@@ -83,7 +83,7 @@ ob_start();
               <div class="icon">
                 <img src="assets/img/icon/hiking.svg" alt="" />
               </div>
-              <h4><a href="tour.html">Thailand</a></h4>
+              <h4><a href="thailand.php">Thailand</a></h4>
             </div>
           </div>
         </div>
@@ -100,7 +100,7 @@ ob_start();
               <div class="icon">
                 <img src="assets/img/icon/hiking.svg" alt="" />
               </div>
-              <h4><a href="tour-2.html">Bali</a></h4>
+              <h4><a href="bali.php">Bali</a></h4>
             </div>
           </div>
         </div>
@@ -117,7 +117,7 @@ ob_start();
               <div class="icon">
                 <img src="assets/img/icon/hiking.svg" alt="" />
               </div>
-              <h4><a href="tour-3.html">Singapore</a></h4>
+              <h4><a href="singapore.php">Singapore</a></h4>
             </div>
           </div>
         </div>
@@ -134,7 +134,7 @@ ob_start();
               <div class="icon">
                 <img src="assets/img/icon/hiking.svg" alt="" />
               </div>
-              <h4><a href="tour-category.html">Europe</a></h4>
+              <h4><a href="europe.php">Europe</a></h4>
             </div>
           </div>
         </div>
@@ -151,7 +151,7 @@ ob_start();
               <div class="icon">
                 <img src="assets/img/icon/hiking.svg" alt="" />
               </div>
-              <h4><a href="tour-single.html">Vietnam</a></h4>
+              <h4><a href="vietnam.php">Vietnam</a></h4>
             </div>
           </div>
         </div>
@@ -168,7 +168,7 @@ ob_start();
               <div class="icon">
                 <img src="assets/img/icon/hiking.svg" alt="" />
               </div>
-              <h4><a href="tour-booking.html">Dubai</a></h4>
+              <h4><a href="dubai.php">Dubai</a></h4>
             </div>
           </div>
         </div>
@@ -189,7 +189,7 @@ ob_start();
           <span class="site-title-tagline"><i class="far fa-backpack"></i>Exclusive Offers</span>
           <h3 class="site-title mb-3">Special Offers<br>For Your Next Journey</h3>
           <p class="site-desc mb-4">Grab the best deals on top destinations and make your dream vacation a reality.</p>
-          <a href="contact.html" class="theme-btn">Explore All Deals<i class="fas fa-arrow-right"></i></a>
+          <a href="contact-us.php" class="theme-btn">Explore All Deals<i class="fas fa-arrow-right"></i></a>
         </div>
       </div>
 
@@ -283,7 +283,7 @@ ob_start();
                     </ul>
                   </div>
                 </div>
-                <a href="about.html" class="theme-btn">About Us More<i class="fas fa-arrow-right"></i></a>
+                <a href="about.php" class="theme-btn">About Us More<i class="fas fa-arrow-right"></i></a>
               </div>
             </div>
           </div>
@@ -395,7 +395,7 @@ ob_start();
             <h3 class="site-title">Explore the World's Top Destinations</h3>
           </div>
           <div>
-            <a href="tour.html" class="theme-btn">
+            <a href="packages.php" class="theme-btn">
               View All Tours <i class="fas fa-arrow-right"></i>
             </a>
           </div>
@@ -414,7 +414,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Thailand</a></h4>
+            <h4 class="tour-title"><a href="thailand.php">Thailand</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Bangkok & Phuket</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -422,7 +422,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="thailand.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -438,7 +438,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Bali</a></h4>
+            <h4 class="tour-title"><a href="bali.php">Bali</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Ubud & Seminyak</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -446,7 +446,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="bali.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -462,7 +462,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Singapore</a></h4>
+            <h4 class="tour-title"><a href="singapore.php">Singapore</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Marina Bay, Singapore</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -470,7 +470,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="singapore.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -486,7 +486,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Europe</a></h4>
+            <h4 class="tour-title"><a href="europe.php">Europe</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Paris & Zurich</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -494,7 +494,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="europe.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -510,7 +510,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Vietnam</a></h4>
+            <h4 class="tour-title"><a href="vietnam.php">Vietnam</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Hanoi & Ha Long Bay</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -518,7 +518,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="vietnam.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -534,7 +534,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Dubai</a></h4>
+            <h4 class="tour-title"><a href="dubai.php">Dubai</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Downtown Dubai, UAE</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -542,7 +542,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="dubai.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -558,7 +558,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Maldives</a></h4>
+            <h4 class="tour-title"><a href="maldives.php">Maldives</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Male Atoll, Maldives</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -566,7 +566,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="maldives.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -591,7 +591,7 @@ ob_start();
             <h3 class="site-title">Explore India's Top Destinations</h3>
           </div>
           <div>
-            <a href="tour.html" class="theme-btn">
+            <a href="packages.php" class="theme-btn">
               View All Tours <i class="fas fa-arrow-right"></i>
             </a>
           </div>
@@ -610,7 +610,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">North-East</a></h4>
+            <h4 class="tour-title"><a href="north-east.php">North-East</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Meghalaya & Sikkim</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -618,7 +618,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="north-east.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -634,7 +634,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">South</a></h4>
+            <h4 class="tour-title"><a href="south.php">South</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Munnar & Kerala Backwaters</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -642,7 +642,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="south.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -658,7 +658,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Rajasthan</a></h4>
+            <h4 class="tour-title"><a href="rajasthan.php">Rajasthan</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Jaipur & Udaipur</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -666,7 +666,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="rajasthan.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -682,7 +682,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Kashmir</a></h4>
+            <h4 class="tour-title"><a href="kashmir.php">Kashmir</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> Srinagar & Gulmarg</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -690,7 +690,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="kashmir.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -706,7 +706,7 @@ ob_start();
             <img class="shape" src="assets/img/shape/01.png" alt="" />
           </div>
           <div class="tour-content">
-            <h4 class="tour-title"><a href="tour-single.html">Goa</a></h4>
+            <h4 class="tour-title"><a href="goa.php">Goa</a></h4>
             <p class="tour-location"><i class="far fa-location-dot"></i> North & South Goa Beaches</p>
             <div class="tour-rate">
               <span class="badge"><i class="far fa-star"></i> 5.0</span>
@@ -714,7 +714,7 @@ ob_start();
               <span class="tour-rate-review">(2.5k Reviews)</span>
             </div>
             <div class="tour-bottom">
-              <a href="tour-single.html" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
+              <a href="goa.php" class="theme-btn">See More<i class="fas fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -754,7 +754,7 @@ ob_start();
             <img src="assets/img/visa/hotel.png" alt="" />
           </div>
           <div class="visa-content">
-            <h4><a href="visa-single.html">Hotels Booking</a></h4>
+            <h4><a href="hotel-booking.php">Hotels Booking</a></h4>
           </div>
         </div>
       </div>
@@ -766,7 +766,7 @@ ob_start();
             <img src="assets/img/visa/ticketing.png" alt="" />
           </div>
           <div class="visa-content">
-            <h4><a href="visa-single.html">Ticketing</a></h4>
+            <h4><a href="ticketing.php">Ticketing</a></h4>
           </div>
         </div>
       </div>
@@ -778,7 +778,7 @@ ob_start();
             <img src="assets/img/visa/visa-assistance.png" alt="" />
           </div>
           <div class="visa-content">
-            <h4><a href="visa-single.html">Visa Assistance</a></h4>
+            <h4><a href="visa.php">Visa Assistance</a></h4>
           </div>
         </div>
       </div>
@@ -790,7 +790,7 @@ ob_start();
             <img src="assets/img/visa/cruises.png" alt="" />
           </div>
           <div class="visa-content">
-            <h4><a href="visa-single.html">Cruises</a></h4>
+            <h4><a href="royal-caribbean-cruise.php">Cruises</a></h4>
           </div>
         </div>
       </div>
@@ -802,7 +802,7 @@ ob_start();
             <img src="assets/img/visa/packages.png" alt="" />
           </div>
           <div class="visa-content">
-            <h4><a href="visa-single.html">Packages</a></h4>
+            <h4><a href="packages.php">Packages</a></h4>
           </div>
         </div>
       </div>

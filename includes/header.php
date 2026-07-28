@@ -34,7 +34,7 @@
    <div class="main-navigation">
      <nav class="navbar navbar-expand-lg">
        <div class="container position-relative">
-         <a class="navbar-brand" href="index.html">
+         <a class="navbar-brand" href="index.php">
            <img src="assets/img/logo/logo2.png" alt="logo" />
          </a>
          <div class="mobile-menu-right">
@@ -52,7 +52,7 @@
          </div>
          <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar">
            <div class="offcanvas-header">
-             <a href="index.html" class="offcanvas-brand" id="offcanvasNavbarLabel">
+             <a href="index.php" class="offcanvas-brand" id="offcanvasNavbarLabel">
                <img src="assets/img/logo/logo2.png" alt="" />
              </a>
              <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close">

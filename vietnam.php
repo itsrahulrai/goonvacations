@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Vietnam Tour Packages | Go On Vacations';
+$description = 'Explore the Land of the Blue Dragon with Go On Vacations - customized Vietnam holiday packages covering culture, cuisine, and scenic beauty.';
+$keywords = 'Vietnam Tour Packages, Vietnam Holiday, Vietnam Honeymoon Package, Go On Vacations';
 
 ob_start();
 ?>
@@ -10,10 +10,10 @@ ob_start();
 <!-- breadcrumb -->
 <div class="site-breadcrumb" style="background: url(assets/img/breadcrumb/01.png)">
     <div class="container">
-        <h3 class="breadcrumb-title">Bali</h3>
+        <h3 class="breadcrumb-title">Vietnam</h3>
         <ul class="breadcrumb-menu">
             <li><a href="index.php">Home</a></li>
-            <li class="active">Bali</li>
+            <li class="active">Vietnam</li>
         </ul>
     </div>
 </div>

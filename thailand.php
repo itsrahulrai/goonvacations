@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Thailand Tour Packages | Go On Vacations';
+$description = 'Discover Bangkok and Phuket with Go On Vacations - customized Thailand holiday packages for beaches, culture, and nightlife.';
+$keywords = 'Thailand Tour Packages, Thailand Holiday, Bangkok Phuket Tour, Thailand Honeymoon Package, Go On Vacations';
 
 ob_start();
 ?>

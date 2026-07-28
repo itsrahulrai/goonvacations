@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Genting Dream Cruise Packages | Go On Vacations';
+$description = 'Book Genting Dream Cruise packages with Go On Vacations for a premium cruise experience with entertainment, dining, and scenic ocean views.';
+$keywords = 'Genting Dream Cruise, Cruise Packages, Cruise Booking, Go On Vacations';
 
 ob_start();
 ?>

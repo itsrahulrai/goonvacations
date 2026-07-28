@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Rajasthan Tour Packages | Go On Vacations';
+$description = 'Discover royal heritage with Go On Vacations - Rajasthan holiday packages covering Jaipur, Udaipur, Jodhpur, and Jaisalmer.';
+$keywords = 'Rajasthan Tour Packages, Rajasthan Holiday, Jaipur Udaipur Jodhpur Tour, Royal Heritage Tour, Go On Vacations';
 
 ob_start();
 ?>

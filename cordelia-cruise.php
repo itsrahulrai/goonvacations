@@ -1,7 +1,7 @@
 <?php
-$title = 'Go On Vacations | Best Holiday Packages & Tour Operators';
-$description = 'Explore custom holiday packages, domestic and international tours, adventure trips, and seamless travel booking experiences with Go On Vacations.';
-$keywords = 'Go On Vacations, Travel Agency India, Holiday Packages, Tour Operators, Domestic Tours, International Tours, Honeymoon Packages';
+$title = 'Cordelia Cruise Packages | Go On Vacations';
+$description = 'Sail with Cordelia Cruises through Go On Vacations - enjoy India\'s own luxury cruise line with exciting itineraries and onboard experiences.';
+$keywords = 'Cordelia Cruise, Cruise Packages India, Cruise Booking, Go On Vacations';
 
 ob_start();
 ?>
